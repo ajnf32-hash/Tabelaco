@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T00:43:53.396Z",
+ "atualizado": "2026-11-29T08:09:40.855Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -83,14 +83,14 @@
    "grupo": "",
    "time": "Bahia",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-   "pontos": 54,
-   "jogos": 36,
-   "vitorias": 14,
+   "pontos": 57,
+   "jogos": 37,
+   "vitorias": 15,
    "empates": 12,
    "derrotas": 10,
-   "golsPro": 50,
-   "golsContra": 46,
-   "saldo": 4
+   "golsPro": 52,
+   "golsContra": 47,
+   "saldo": 5
   },
   {
    "posicao": 7,
@@ -196,13 +196,13 @@
    "time": "Botafogo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
    "pontos": 43,
-   "jogos": 36,
+   "jogos": 37,
    "vitorias": 11,
    "empates": 10,
-   "derrotas": 15,
-   "golsPro": 47,
-   "golsContra": 58,
-   "saldo": -11
+   "derrotas": 16,
+   "golsPro": 48,
+   "golsContra": 60,
+   "saldo": -12
   },
   {
    "posicao": 15,
@@ -6506,10 +6506,10 @@
    "visitante": "Bahia",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "First Half",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"

@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T00:43:56.886Z",
+ "atualizado": "2026-11-29T08:09:43.917Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -7571,17 +7571,17 @@
   {
    "data": "2026-11-28",
    "hora": "23:00",
-   "rodada": "2nd Leg - Fortaleza lead 2-1 on aggregate",
+   "rodada": "2nd Leg - Fortaleza win 2-1 on aggregate",
    "local": "Arena Castelão",
    "cidade": "Fortaleza",
    "mandante": "Fortaleza",
    "visitante": "Criciúma",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6272.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/9971.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Second Half",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
