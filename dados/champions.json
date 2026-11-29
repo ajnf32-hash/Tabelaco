@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-28T19:01:35.937Z",
+ "atualizado": "2026-11-29T00:44:07.740Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2412,6 +2412,186 @@
    "visitante": "Brugge",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "17:45",
+   "rodada": "",
+   "local": "Estadio La Cartuja",
+   "cidade": "Sevilla",
+   "mandante": "Real Betis",
+   "visitante": "Como",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "17:45",
+   "rodada": "",
+   "local": "Národny Futbalovy Stadión",
+   "cidade": "Bratislava",
+   "mandante": "Slovan Bratislava",
+   "visitante": "Shakhtar Donetsk",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Emirates Stadium",
+   "cidade": "London",
+   "mandante": "Arsenal",
+   "visitante": "Real Madrid",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Signal Iduna Park",
+   "cidade": "Aue",
+   "mandante": "Borussia Dortmund",
+   "visitante": "Inter de Milão",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Raiffeisen Arena (Linz)",
+   "cidade": "Linz",
+   "mandante": "LASK",
+   "visitante": "Fenerbahce",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Stade Bollaert-Delelis",
+   "cidade": "Lens",
+   "mandante": "Lens",
+   "visitante": "Bodo/Glimt",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Anfield",
+   "cidade": "Liverpool",
+   "mandante": "Liverpool",
+   "visitante": "Porto",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Philips Stadion",
+   "cidade": "Eindhoven",
+   "mandante": "PSV",
+   "visitante": "Atlético de Madrid",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "MHPArena",
+   "cidade": "Stuttgart",
+   "mandante": "Stuttgart",
+   "visitante": "Lille",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

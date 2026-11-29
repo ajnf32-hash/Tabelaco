@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-28T19:01:37.641Z",
+ "atualizado": "2026-11-29T00:44:10.626Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -151,6 +151,20 @@
   {
    "posicao": 11,
    "grupo": "",
+   "time": "Aston Villa",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "pontos": 15,
+   "jogos": 12,
+   "vitorias": 3,
+   "empates": 6,
+   "derrotas": 3,
+   "golsPro": 16,
+   "golsContra": 19,
+   "saldo": -3
+  },
+  {
+   "posicao": 12,
+   "grupo": "",
    "time": "Hull City",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "pontos": 14,
@@ -161,20 +175,6 @@
    "golsPro": 13,
    "golsContra": 11,
    "saldo": 2
-  },
-  {
-   "posicao": 12,
-   "grupo": "",
-   "time": "Aston Villa",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-   "pontos": 14,
-   "jogos": 11,
-   "vitorias": 3,
-   "empates": 5,
-   "derrotas": 3,
-   "golsPro": 14,
-   "golsContra": 17,
-   "saldo": -3
   },
   {
    "posicao": 13,
@@ -223,13 +223,13 @@
    "grupo": "",
    "time": "Ipswich Town",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-   "pontos": 11,
-   "jogos": 11,
+   "pontos": 12,
+   "jogos": 12,
    "vitorias": 3,
-   "empates": 2,
+   "empates": 3,
    "derrotas": 6,
-   "golsPro": 15,
-   "golsContra": 22,
+   "golsPro": 17,
+   "golsContra": 24,
    "saldo": -7
   },
   {
@@ -2460,10 +2460,10 @@
    "visitante": "Aston Villa",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Second Half",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"

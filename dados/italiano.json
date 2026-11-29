@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-28T19:01:40.465Z",
+ "atualizado": "2026-11-29T00:44:15.789Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -25,6 +25,20 @@
   {
    "posicao": 2,
    "grupo": "",
+   "time": "Inter de Milão",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "pontos": 32,
+   "jogos": 13,
+   "vitorias": 10,
+   "empates": 2,
+   "derrotas": 1,
+   "golsPro": 36,
+   "golsContra": 17,
+   "saldo": 19
+  },
+  {
+   "posicao": 3,
+   "grupo": "",
    "time": "Roma",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
    "pontos": 30,
@@ -35,20 +49,6 @@
    "golsPro": 36,
    "golsContra": 11,
    "saldo": 25
-  },
-  {
-   "posicao": 3,
-   "grupo": "",
-   "time": "Inter de Milão",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-   "pontos": 29,
-   "jogos": 12,
-   "vitorias": 9,
-   "empates": 2,
-   "derrotas": 1,
-   "golsPro": 32,
-   "golsContra": 17,
-   "saldo": 15
   },
   {
    "posicao": 4,
@@ -140,13 +140,13 @@
    "time": "Genoa",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
    "pontos": 16,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 5,
    "empates": 1,
-   "derrotas": 6,
+   "derrotas": 7,
    "golsPro": 13,
-   "golsContra": 16,
-   "saldo": -3
+   "golsContra": 20,
+   "saldo": -7
   },
   {
    "posicao": 11,
@@ -2650,10 +2650,10 @@
    "visitante": "Genoa",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"

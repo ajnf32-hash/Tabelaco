@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-28T19:01:41.487Z",
+ "atualizado": "2026-11-29T00:44:17.428Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -97,13 +97,13 @@
    "grupo": "",
    "time": "Eintracht Frankfurt",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-   "pontos": 15,
-   "jogos": 10,
+   "pontos": 16,
+   "jogos": 11,
    "vitorias": 4,
-   "empates": 3,
+   "empates": 4,
    "derrotas": 3,
-   "golsPro": 16,
-   "golsContra": 20,
+   "golsPro": 18,
+   "golsContra": 22,
    "saldo": -4
   },
   {
@@ -111,13 +111,13 @@
    "grupo": "",
    "time": "Stuttgart",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-   "pontos": 13,
-   "jogos": 10,
+   "pontos": 14,
+   "jogos": 11,
    "vitorias": 4,
-   "empates": 1,
+   "empates": 2,
    "derrotas": 5,
-   "golsPro": 15,
-   "golsContra": 15,
+   "golsPro": 17,
+   "golsContra": 17,
    "saldo": 0
   },
   {
@@ -1815,7 +1815,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2089,10 +2089,10 @@
    "visitante": "Eintracht Frankfurt",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Second Half",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
