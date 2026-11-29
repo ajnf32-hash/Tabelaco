@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T08:09:57.509Z",
+ "atualizado": "2026-11-29T17:02:06.062Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -109,6 +109,20 @@
   {
    "posicao": 8,
    "grupo": "",
+   "time": "Napoli",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+   "pontos": 19,
+   "jogos": 13,
+   "vitorias": 5,
+   "empates": 4,
+   "derrotas": 4,
+   "golsPro": 19,
+   "golsContra": 14,
+   "saldo": 5
+  },
+  {
+   "posicao": 9,
+   "grupo": "",
    "time": "Bologna",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
    "pontos": 19,
@@ -119,20 +133,6 @@
    "golsPro": 17,
    "golsContra": 15,
    "saldo": 2
-  },
-  {
-   "posicao": 9,
-   "grupo": "",
-   "time": "Napoli",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-   "pontos": 18,
-   "jogos": 12,
-   "vitorias": 5,
-   "empates": 3,
-   "derrotas": 4,
-   "golsPro": 19,
-   "golsContra": 14,
-   "saldo": 5
   },
   {
    "posicao": 10,
@@ -224,30 +224,44 @@
    "time": "Fiorentina",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
    "pontos": 9,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 2,
    "empates": 3,
-   "derrotas": 7,
+   "derrotas": 8,
    "golsPro": 17,
-   "golsContra": 28,
-   "saldo": -11
+   "golsContra": 29,
+   "saldo": -12
   },
   {
    "posicao": 17,
    "grupo": "",
+   "time": "Udinese",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "pontos": 9,
+   "jogos": 13,
+   "vitorias": 2,
+   "empates": 3,
+   "derrotas": 8,
+   "golsPro": 14,
+   "golsContra": 26,
+   "saldo": -12
+  },
+  {
+   "posicao": 18,
+   "grupo": "",
    "time": "Sassuolo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-   "pontos": 8,
-   "jogos": 12,
+   "pontos": 9,
+   "jogos": 13,
    "vitorias": 2,
-   "empates": 2,
+   "empates": 3,
    "derrotas": 8,
    "golsPro": 16,
    "golsContra": 31,
    "saldo": -15
   },
   {
-   "posicao": 18,
+   "posicao": 19,
    "grupo": "",
    "time": "Parma",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
@@ -261,7 +275,7 @@
    "saldo": -15
   },
   {
-   "posicao": 19,
+   "posicao": 20,
    "grupo": "",
    "time": "Venezia",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
@@ -273,20 +287,6 @@
    "golsPro": 8,
    "golsContra": 25,
    "saldo": -17
-  },
-  {
-   "posicao": 20,
-   "grupo": "",
-   "time": "Udinese",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-   "pontos": 6,
-   "jogos": 12,
-   "vitorias": 1,
-   "empates": 3,
-   "derrotas": 8,
-   "golsPro": 13,
-   "golsContra": 26,
-   "saldo": -13
   }
  ],
  "jogos": [
@@ -2670,10 +2670,10 @@
    "visitante": "Fiorentina",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2690,10 +2690,10 @@
    "visitante": "Napoli",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2713,7 +2713,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "fontes": [
     "espn",
     "fotmob"

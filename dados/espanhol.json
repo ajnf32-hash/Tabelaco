@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T08:09:56.575Z",
+ "atualizado": "2026-11-29T17:02:05.139Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -137,6 +137,20 @@
   {
    "posicao": 10,
    "grupo": "",
+   "time": "Osasuna",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "pontos": 16,
+   "jogos": 14,
+   "vitorias": 4,
+   "empates": 4,
+   "derrotas": 6,
+   "golsPro": 14,
+   "golsContra": 24,
+   "saldo": -10
+  },
+  {
+   "posicao": 11,
+   "grupo": "",
    "time": "Villarreal",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
    "pontos": 15,
@@ -149,7 +163,7 @@
    "saldo": 1
   },
   {
-   "posicao": 11,
+   "posicao": 12,
    "grupo": "",
    "time": "Espanyol",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
@@ -163,7 +177,7 @@
    "saldo": 0
   },
   {
-   "posicao": 12,
+   "posicao": 13,
    "grupo": "",
    "time": "Rayo Vallecano",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -175,20 +189,6 @@
    "golsPro": 16,
    "golsContra": 22,
    "saldo": -6
-  },
-  {
-   "posicao": 13,
-   "grupo": "",
-   "time": "Osasuna",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-   "pontos": 15,
-   "jogos": 13,
-   "vitorias": 4,
-   "empates": 3,
-   "derrotas": 6,
-   "golsPro": 13,
-   "golsContra": 23,
-   "saldo": -10
   },
   {
    "posicao": 14,
@@ -207,6 +207,20 @@
   {
    "posicao": 15,
    "grupo": "",
+   "time": "Valencia",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "pontos": 13,
+   "jogos": 14,
+   "vitorias": 3,
+   "empates": 4,
+   "derrotas": 7,
+   "golsPro": 10,
+   "golsContra": 21,
+   "saldo": -11
+  },
+  {
+   "posicao": 16,
+   "grupo": "",
    "time": "Celta Vigo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
    "pontos": 13,
@@ -217,20 +231,6 @@
    "golsPro": 11,
    "golsContra": 12,
    "saldo": -1
-  },
-  {
-   "posicao": 16,
-   "grupo": "",
-   "time": "Valencia",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-   "pontos": 12,
-   "jogos": 13,
-   "vitorias": 3,
-   "empates": 3,
-   "derrotas": 7,
-   "golsPro": 9,
-   "golsContra": 20,
-   "saldo": -11
   },
   {
    "posicao": 17,
@@ -2859,10 +2859,10 @@
    "visitante": "Osasuna",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2882,7 +2882,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "Second Half",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T08:09:59.318Z",
+ "atualizado": "2026-11-29T17:02:08.221Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -39,6 +39,20 @@
   {
    "posicao": 3,
    "grupo": "",
+   "time": "Marselha",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "pontos": 21,
+   "jogos": 12,
+   "vitorias": 7,
+   "empates": 0,
+   "derrotas": 5,
+   "golsPro": 26,
+   "golsContra": 17,
+   "saldo": 9
+  },
+  {
+   "posicao": 4,
+   "grupo": "",
    "time": "Brest",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
    "pontos": 21,
@@ -51,7 +65,7 @@
    "saldo": 8
   },
   {
-   "posicao": 4,
+   "posicao": 5,
    "grupo": "",
    "time": "Lille",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -65,7 +79,7 @@
    "saldo": 5
   },
   {
-   "posicao": 5,
+   "posicao": 6,
    "grupo": "",
    "time": "Lyon",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
@@ -79,7 +93,7 @@
    "saldo": 7
   },
   {
-   "posicao": 6,
+   "posicao": 7,
    "grupo": "",
    "time": "Nice",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
@@ -91,20 +105,6 @@
    "golsPro": 21,
    "golsContra": 16,
    "saldo": 5
-  },
-  {
-   "posicao": 7,
-   "grupo": "",
-   "time": "Marselha",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-   "pontos": 18,
-   "jogos": 11,
-   "vitorias": 6,
-   "empates": 0,
-   "derrotas": 5,
-   "golsPro": 24,
-   "golsContra": 17,
-   "saldo": 7
   },
   {
    "posicao": 8,
@@ -207,20 +207,6 @@
   {
    "posicao": 15,
    "grupo": "",
-   "time": "Auxerre",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-   "pontos": 11,
-   "jogos": 11,
-   "vitorias": 3,
-   "empates": 2,
-   "derrotas": 6,
-   "golsPro": 14,
-   "golsContra": 25,
-   "saldo": -11
-  },
-  {
-   "posicao": 16,
-   "grupo": "",
    "time": "Troyes",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
    "pontos": 11,
@@ -231,6 +217,20 @@
    "golsPro": 11,
    "golsContra": 22,
    "saldo": -11
+  },
+  {
+   "posicao": 16,
+   "grupo": "",
+   "time": "Auxerre",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "pontos": 11,
+   "jogos": 12,
+   "vitorias": 3,
+   "empates": 2,
+   "derrotas": 7,
+   "golsPro": 14,
+   "golsContra": 27,
+   "saldo": -13
   },
   {
    "posicao": 17,
@@ -2280,10 +2280,10 @@
    "visitante": "Marselha",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2303,7 +2303,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "In Progress",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

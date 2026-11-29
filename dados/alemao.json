@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T08:09:58.434Z",
+ "atualizado": "2026-11-29T17:02:07.121Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -25,6 +25,20 @@
   {
    "posicao": 2,
    "grupo": "",
+   "time": "Freiburg",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+   "pontos": 23,
+   "jogos": 11,
+   "vitorias": 7,
+   "empates": 2,
+   "derrotas": 2,
+   "golsPro": 23,
+   "golsContra": 12,
+   "saldo": 11
+  },
+  {
+   "posicao": 3,
+   "grupo": "",
    "time": "Bayern de Munique",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
    "pontos": 23,
@@ -37,31 +51,17 @@
    "saldo": 20
   },
   {
-   "posicao": 3,
-   "grupo": "",
-   "time": "Freiburg",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-   "pontos": 22,
-   "jogos": 10,
-   "vitorias": 7,
-   "empates": 1,
-   "derrotas": 2,
-   "golsPro": 21,
-   "golsContra": 10,
-   "saldo": 11
-  },
-  {
    "posicao": 4,
    "grupo": "",
    "time": "RB Leipzig",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-   "pontos": 21,
-   "jogos": 10,
+   "pontos": 22,
+   "jogos": 11,
    "vitorias": 7,
-   "empates": 0,
+   "empates": 1,
    "derrotas": 3,
-   "golsPro": 32,
-   "golsContra": 14,
+   "golsPro": 34,
+   "golsContra": 16,
    "saldo": 18
   },
   {
@@ -2109,10 +2109,10 @@
    "visitante": "RB Leipzig",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2132,7 +2132,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "fontes": [
     "espn",
     "fotmob"
