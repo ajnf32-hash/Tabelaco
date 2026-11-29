@@ -6,21 +6,21 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-29T17:02:05.139Z",
+ "atualizado": "2026-11-29T23:15:08.035Z",
  "classificacao": [
   {
    "posicao": 1,
    "grupo": "",
    "time": "Barcelona",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "pontos": 36,
-   "jogos": 13,
-   "vitorias": 12,
+   "pontos": 39,
+   "jogos": 14,
+   "vitorias": 13,
    "empates": 0,
    "derrotas": 1,
-   "golsPro": 51,
-   "golsContra": 15,
-   "saldo": 36
+   "golsPro": 56,
+   "golsContra": 16,
+   "saldo": 40
   },
   {
    "posicao": 2,
@@ -70,16 +70,30 @@
    "time": "Real Sociedad",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "pontos": 22,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 7,
    "empates": 1,
-   "derrotas": 5,
-   "golsPro": 23,
-   "golsContra": 23,
-   "saldo": 0
+   "derrotas": 6,
+   "golsPro": 25,
+   "golsContra": 27,
+   "saldo": -2
   },
   {
    "posicao": 6,
+   "grupo": "",
+   "time": "Sevilla",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "pontos": 22,
+   "jogos": 14,
+   "vitorias": 6,
+   "empates": 4,
+   "derrotas": 4,
+   "golsPro": 22,
+   "golsContra": 22,
+   "saldo": 0
+  },
+  {
+   "posicao": 7,
    "grupo": "",
    "time": "Racing Santander",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
@@ -93,7 +107,7 @@
    "saldo": -10
   },
   {
-   "posicao": 7,
+   "posicao": 8,
    "grupo": "",
    "time": "Athletic Bilbao",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
@@ -107,7 +121,7 @@
    "saldo": 4
   },
   {
-   "posicao": 8,
+   "posicao": 9,
    "grupo": "",
    "time": "Alavés",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
@@ -121,21 +135,21 @@
    "saldo": 1
   },
   {
-   "posicao": 9,
+   "posicao": 10,
    "grupo": "",
-   "time": "Sevilla",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-   "pontos": 19,
-   "jogos": 13,
+   "time": "Villarreal",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "pontos": 18,
+   "jogos": 14,
    "vitorias": 5,
-   "empates": 4,
-   "derrotas": 4,
-   "golsPro": 18,
-   "golsContra": 20,
-   "saldo": -2
+   "empates": 3,
+   "derrotas": 6,
+   "golsPro": 21,
+   "golsContra": 19,
+   "saldo": 2
   },
   {
-   "posicao": 10,
+   "posicao": 11,
    "grupo": "",
    "time": "Osasuna",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
@@ -147,20 +161,6 @@
    "golsPro": 14,
    "golsContra": 24,
    "saldo": -10
-  },
-  {
-   "posicao": 11,
-   "grupo": "",
-   "time": "Villarreal",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-   "pontos": 15,
-   "jogos": 13,
-   "vitorias": 4,
-   "empates": 3,
-   "derrotas": 6,
-   "golsPro": 19,
-   "golsContra": 18,
-   "saldo": 1
   },
   {
    "posicao": 12,
@@ -196,13 +196,13 @@
    "time": "Deportivo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
    "pontos": 15,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 3,
    "empates": 6,
-   "derrotas": 4,
-   "golsPro": 16,
-   "golsContra": 17,
-   "saldo": -1
+   "derrotas": 5,
+   "golsPro": 17,
+   "golsContra": 22,
+   "saldo": -5
   },
   {
    "posicao": 15,
@@ -224,13 +224,13 @@
    "time": "Celta Vigo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
    "pontos": 13,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 2,
    "empates": 7,
-   "derrotas": 4,
-   "golsPro": 11,
-   "golsContra": 12,
-   "saldo": -1
+   "derrotas": 5,
+   "golsPro": 12,
+   "golsContra": 14,
+   "saldo": -2
   },
   {
    "posicao": 17,
@@ -2879,10 +2879,10 @@
    "visitante": "Barcelona",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Second Half",
+   "golsMandante": 1,
+   "golsVisitante": 5,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2898,10 +2898,10 @@
    "visitante": "Villarreal",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2918,10 +2918,10 @@
    "visitante": "Sevilla",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 4,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
