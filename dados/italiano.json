@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-30T15:55:04.457Z",
+ "atualizado": "2026-12-01T06:19:27.827Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -53,6 +53,20 @@
   {
    "posicao": 4,
    "grupo": "",
+   "time": "Milan",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "pontos": 30,
+   "jogos": 13,
+   "vitorias": 9,
+   "empates": 3,
+   "derrotas": 1,
+   "golsPro": 29,
+   "golsContra": 14,
+   "saldo": 15
+  },
+  {
+   "posicao": 5,
+   "grupo": "",
    "time": "Como",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
    "pontos": 29,
@@ -63,20 +77,6 @@
    "golsPro": 23,
    "golsContra": 10,
    "saldo": 13
-  },
-  {
-   "posicao": 5,
-   "grupo": "",
-   "time": "Milan",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-   "pontos": 27,
-   "jogos": 12,
-   "vitorias": 8,
-   "empates": 3,
-   "derrotas": 1,
-   "golsPro": 28,
-   "golsContra": 14,
-   "saldo": 14
   },
   {
    "posicao": 6,
@@ -137,6 +137,20 @@
   {
    "posicao": 10,
    "grupo": "",
+   "time": "Atalanta",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "pontos": 18,
+   "jogos": 13,
+   "vitorias": 5,
+   "empates": 3,
+   "derrotas": 5,
+   "golsPro": 23,
+   "golsContra": 25,
+   "saldo": -2
+  },
+  {
+   "posicao": 11,
+   "grupo": "",
    "time": "Genoa",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
    "pontos": 16,
@@ -149,32 +163,18 @@
    "saldo": -7
   },
   {
-   "posicao": 11,
+   "posicao": 12,
    "grupo": "",
    "time": "Cagliari",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
    "pontos": 16,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 5,
    "empates": 1,
-   "derrotas": 6,
+   "derrotas": 7,
    "golsPro": 10,
-   "golsContra": 17,
-   "saldo": -7
-  },
-  {
-   "posicao": 12,
-   "grupo": "",
-   "time": "Atalanta",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-   "pontos": 15,
-   "jogos": 12,
-   "vitorias": 4,
-   "empates": 3,
-   "derrotas": 5,
-   "golsPro": 21,
-   "golsContra": 24,
-   "saldo": -3
+   "golsContra": 18,
+   "saldo": -8
   },
   {
    "posicao": 13,
@@ -210,13 +210,13 @@
    "time": "Lecce",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
    "pontos": 10,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 3,
    "empates": 1,
-   "derrotas": 8,
-   "golsPro": 12,
-   "golsContra": 25,
-   "saldo": -13
+   "derrotas": 9,
+   "golsPro": 13,
+   "golsContra": 27,
+   "saldo": -14
   },
   {
    "posicao": 16,
@@ -2470,11 +2470,10 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-22",
@@ -2490,11 +2489,10 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-22",
@@ -2510,11 +2508,10 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-22",
@@ -2530,11 +2527,10 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-22",
@@ -2550,11 +2546,10 @@
    "golsVisitante": 4,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-23",
@@ -2746,10 +2741,10 @@
    "visitante": "Atalanta",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2766,10 +2761,10 @@
    "visitante": "Milan",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
     "espn",
     "fotmob"
@@ -2966,6 +2961,406 @@
    "visitante": "Cagliari",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stadio Friuli",
+   "cidade": "Udine",
+   "mandante": "Udinese",
+   "visitante": "Frosinone",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Unipol Domus",
+   "cidade": "Cagliari",
+   "mandante": "Cagliari",
+   "visitante": "Venezia",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Via Del Mare",
+   "cidade": "Lecce",
+   "mandante": "Lecce",
+   "visitante": "Sassuolo",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Giuseppe Sinigaglia",
+   "cidade": "Como",
+   "mandante": "Como",
+   "visitante": "Bologna",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "11:30",
+   "rodada": "",
+   "local": "Olimpico",
+   "cidade": "Roma",
+   "mandante": "Lazio",
+   "visitante": "Roma",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "San Siro",
+   "cidade": "Milano",
+   "mandante": "Inter de Milão",
+   "visitante": "Torino",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Ennio Tardini",
+   "cidade": "Parma",
+   "mandante": "Parma",
+   "visitante": "Fiorentina",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stadio Diego Armando Maradona",
+   "cidade": "Napoli",
+   "mandante": "Napoli",
+   "visitante": "Milan",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "New Balance Arena",
+   "cidade": "Bergamo",
+   "mandante": "Atalanta",
+   "visitante": "Genoa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Allianz Stadium",
+   "cidade": "Torino",
+   "mandante": "Juventus",
+   "visitante": "Monza",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "Stadio Benito Stirpe",
+   "cidade": "Frosinone",
+   "mandante": "Frosinone",
+   "visitante": "Lazio",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Via Del Mare",
+   "cidade": "Lecce",
+   "mandante": "Lecce",
+   "visitante": "Inter de Milão",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Mapei Stadium",
+   "cidade": "Reggio Emilia",
+   "mandante": "Sassuolo",
+   "visitante": "Parma",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "San Siro",
+   "cidade": "Milano",
+   "mandante": "Milan",
+   "visitante": "Como",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Olimpico",
+   "cidade": "Roma",
+   "mandante": "Roma",
+   "visitante": "Juventus",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "11:30",
+   "rodada": "",
+   "local": "Stadio Artemio Franchi",
+   "cidade": "Firenze",
+   "mandante": "Fiorentina",
+   "visitante": "Bologna",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadio Olimpico Grande Torino",
+   "cidade": "Torino",
+   "mandante": "Torino",
+   "visitante": "Cagliari",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadio Pier Luigi Penzo",
+   "cidade": "Venezia",
+   "mandante": "Venezia",
+   "visitante": "Monza",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Stadio Luigi Ferraris",
+   "cidade": "Genova",
+   "mandante": "Genoa",
+   "visitante": "Udinese",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "New Balance Arena",
+   "cidade": "Bergamo",
+   "mandante": "Atalanta",
+   "visitante": "Napoli",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

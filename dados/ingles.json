@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-30T15:55:01.101Z",
+ "atualizado": "2026-12-01T06:19:22.883Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2337,11 +2337,10 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-22",
@@ -2357,11 +2356,10 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-23",
@@ -2973,6 +2971,806 @@
    "visitante": "Arsenal",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Craven Cottage",
+   "cidade": "London",
+   "mandante": "Fulham",
+   "visitante": "Brentford",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Portman Road",
+   "cidade": "Ipswich",
+   "mandante": "Ipswich Town",
+   "visitante": "Newcastle",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Anfield",
+   "cidade": "Liverpool",
+   "mandante": "Liverpool",
+   "visitante": "Leeds",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "Etihad Stadium",
+   "cidade": "Manchester",
+   "mandante": "Manchester City",
+   "visitante": "Chelsea",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Emirates Stadium",
+   "cidade": "London",
+   "mandante": "Arsenal",
+   "visitante": "Bournemouth",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "American Express Stadium",
+   "cidade": "Falmer",
+   "mandante": "Brighton",
+   "visitante": "Everton",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadium of Light",
+   "cidade": "Sunderland",
+   "mandante": "Sunderland",
+   "visitante": "Nottingham Forest",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "16:30",
+   "rodada": "",
+   "local": "Coventry Building Society Arena",
+   "cidade": "Coventry",
+   "mandante": "Coventry City",
+   "visitante": "Aston Villa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:00",
+   "rodada": "",
+   "local": "Selhurst Park",
+   "cidade": "London",
+   "mandante": "Crystal Palace",
+   "visitante": "Manchester United",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "The MKM Stadium",
+   "cidade": "Hull",
+   "mandante": "Hull City",
+   "visitante": "Tottenham",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "12:30",
+   "rodada": "",
+   "local": "Gtech Community Stadium",
+   "cidade": "Brentford",
+   "mandante": "Brentford",
+   "visitante": "Newcastle",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Vitality Stadium",
+   "cidade": "Bournemouth",
+   "mandante": "Bournemouth",
+   "visitante": "Coventry City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Elland Road",
+   "cidade": "Leeds",
+   "mandante": "Leeds",
+   "visitante": "Fulham",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Etihad Stadium",
+   "cidade": "Manchester",
+   "mandante": "Manchester City",
+   "visitante": "Hull City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "Anfield",
+   "cidade": "Liverpool",
+   "mandante": "Liverpool",
+   "visitante": "Tottenham",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "American Express Stadium",
+   "cidade": "Falmer",
+   "mandante": "Brighton",
+   "visitante": "Ipswich Town",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "The City Ground",
+   "cidade": "Nottingham",
+   "mandante": "Nottingham Forest",
+   "visitante": "Everton",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadium of Light",
+   "cidade": "Sunderland",
+   "mandante": "Sunderland",
+   "visitante": "Crystal Palace",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "16:30",
+   "rodada": "",
+   "local": "Emirates Stadium",
+   "cidade": "London",
+   "mandante": "Arsenal",
+   "visitante": "Manchester United",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Stamford Bridge",
+   "cidade": "London",
+   "mandante": "Chelsea",
+   "visitante": "Aston Villa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "12:30",
+   "rodada": "",
+   "local": "Villa Park",
+   "cidade": "Birmingham",
+   "mandante": "Aston Villa",
+   "visitante": "Leeds",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Hill Dickinson Stadium",
+   "cidade": "Liverpool",
+   "mandante": "Everton",
+   "visitante": "Sunderland",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Craven Cottage",
+   "cidade": "London",
+   "mandante": "Fulham",
+   "visitante": "Brighton",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Portman Road",
+   "cidade": "Ipswich",
+   "mandante": "Ipswich Town",
+   "visitante": "Brentford",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Tottenham Hotspur Stadium",
+   "cidade": "London",
+   "mandante": "Tottenham",
+   "visitante": "Bournemouth",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "The MKM Stadium",
+   "cidade": "Hull",
+   "mandante": "Hull City",
+   "visitante": "Liverpool",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "St. James' Park",
+   "cidade": "Newcastle-upon-Tyne",
+   "mandante": "Newcastle",
+   "visitante": "Manchester City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Coventry Building Society Arena",
+   "cidade": "Coventry",
+   "mandante": "Coventry City",
+   "visitante": "Chelsea",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "16:30",
+   "rodada": "",
+   "local": "Old Trafford",
+   "cidade": "Manchester",
+   "mandante": "Manchester United",
+   "visitante": "Nottingham Forest",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "19:00",
+   "rodada": "",
+   "local": "Selhurst Park",
+   "cidade": "London",
+   "mandante": "Crystal Palace",
+   "visitante": "Arsenal",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "The MKM Stadium",
+   "cidade": "Hull",
+   "mandante": "Hull City",
+   "visitante": "Leeds",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Tottenham Hotspur Stadium",
+   "cidade": "London",
+   "mandante": "Tottenham",
+   "visitante": "Brighton",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "20:15",
+   "rodada": "",
+   "local": "Hill Dickinson Stadium",
+   "cidade": "Liverpool",
+   "mandante": "Everton",
+   "visitante": "Manchester City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Coventry Building Society Arena",
+   "cidade": "Coventry",
+   "mandante": "Coventry City",
+   "visitante": "Brentford",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Selhurst Park",
+   "cidade": "London",
+   "mandante": "Crystal Palace",
+   "visitante": "Bournemouth",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Craven Cottage",
+   "cidade": "London",
+   "mandante": "Fulham",
+   "visitante": "Arsenal",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Old Trafford",
+   "cidade": "Manchester",
+   "mandante": "Manchester United",
+   "visitante": "Sunderland",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "St. James' Park",
+   "cidade": "Newcastle-upon-Tyne",
+   "mandante": "Newcastle",
+   "visitante": "Nottingham Forest",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "20:15",
+   "rodada": "",
+   "local": "Villa Park",
+   "cidade": "Birmingham",
+   "mandante": "Aston Villa",
+   "visitante": "Liverpool",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "20:15",
+   "rodada": "",
+   "local": "Portman Road",
+   "cidade": "Ipswich",
+   "mandante": "Ipswich Town",
+   "visitante": "Chelsea",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-11-30T15:55:07.191Z",
+ "atualizado": "2026-12-01T06:19:30.516Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2100,11 +2100,10 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-22",
@@ -2120,7 +2119,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2139,11 +2138,10 @@
    "golsVisitante": 3,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "historico",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-11-27",
@@ -2493,6 +2491,185 @@
    "visitante": "Nice",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade de l'Abbé-Deschamps",
+   "cidade": "Auxerre",
+   "mandante": "Auxerre",
+   "visitante": "Toulouse",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Parc des Princes",
+   "cidade": "Paris",
+   "mandante": "Paris Saint-Germain",
+   "visitante": "Paris FC",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Raymond Kopa",
+   "cidade": "Angers",
+   "mandante": "Angers",
+   "visitante": "Strasbourg",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Francis-Le Blé",
+   "cidade": "Brest",
+   "mandante": "Brest",
+   "visitante": "Troyes",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Océane",
+   "cidade": "Le Havre",
+   "mandante": "Le Havre",
+   "visitante": "Le Mans",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Allianz Riviera",
+   "cidade": "Nice",
+   "mandante": "Nice",
+   "visitante": "Lens",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stade du Moustoir - Yves Allainmat",
+   "cidade": "Lorient",
+   "mandante": "Lorient",
+   "visitante": "Lille",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "fontes": [
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Roazhon Park",
+   "cidade": "Rennes",
+   "mandante": "Rennes",
+   "visitante": "Monaco",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Groupama Stadium",
+   "cidade": "Lyon",
+   "mandante": "Lyon",
+   "visitante": "Marselha",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
