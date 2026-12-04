@@ -6,10 +6,24 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-04T13:51:37.083Z",
+ "atualizado": "2026-12-04T21:46:18.832Z",
  "classificacao": [
   {
    "posicao": 1,
+   "grupo": "",
+   "time": "Bayern de Munique",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "pontos": 26,
+   "jogos": 12,
+   "vitorias": 7,
+   "empates": 5,
+   "derrotas": 0,
+   "golsPro": 31,
+   "golsContra": 10,
+   "saldo": 21
+  },
+  {
+   "posicao": 2,
    "grupo": "",
    "time": "Borussia Dortmund",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
@@ -23,7 +37,7 @@
    "saldo": 9
   },
   {
-   "posicao": 2,
+   "posicao": 3,
    "grupo": "",
    "time": "Freiburg",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
@@ -35,20 +49,6 @@
    "golsPro": 23,
    "golsContra": 12,
    "saldo": 11
-  },
-  {
-   "posicao": 3,
-   "grupo": "",
-   "time": "Bayern de Munique",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-   "pontos": 23,
-   "jogos": 11,
-   "vitorias": 6,
-   "empates": 5,
-   "derrotas": 0,
-   "golsPro": 30,
-   "golsContra": 10,
-   "saldo": 20
   },
   {
    "posicao": 4,
@@ -196,13 +196,13 @@
    "time": "Paderborn",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
    "pontos": 13,
-   "jogos": 11,
+   "jogos": 12,
    "vitorias": 3,
    "empates": 4,
-   "derrotas": 4,
+   "derrotas": 5,
    "golsPro": 16,
-   "golsContra": 16,
-   "saldo": 0
+   "golsContra": 17,
+   "saldo": -1
   },
   {
    "posicao": 15,
@@ -2153,10 +2153,10 @@
    "visitante": "Paderborn",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2347,11 +2347,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-12",
@@ -2386,11 +2385,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-12",
@@ -2406,11 +2404,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-12",
@@ -2426,11 +2423,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -2446,11 +2442,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -2466,11 +2461,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -2486,11 +2480,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-18",
