@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-04T03:46:30.449Z",
+ "atualizado": "2026-12-04T13:51:31.984Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2945,10 +2945,11 @@
    "golsVisitante": 4,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-02",
@@ -2964,10 +2965,11 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-04",
@@ -2983,11 +2985,10 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
-    "espn",
-    "fotmob"
-   ],
-   "conferencia": "confirmado"
+    "espn"
+   ]
   },
   {
    "data": "2026-12-05",
@@ -3174,10 +3175,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-11",
@@ -3212,10 +3214,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -3231,10 +3234,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -3250,10 +3254,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -3269,10 +3274,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-13",
@@ -3288,10 +3294,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-13",
@@ -3326,10 +3333,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-13",
@@ -3345,10 +3353,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-14",
@@ -3364,10 +3373,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-19",
@@ -3504,14 +3514,14 @@
   },
   {
    "data": "2026-12-20",
-   "hora": "20:00",
+   "hora": "17:30",
    "rodada": "",
-   "local": "Riazor",
-   "cidade": "La Coruña",
-   "mandante": "Deportivo",
-   "visitante": "Real Madrid",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "local": "Estadio Coliseum",
+   "cidade": "Getafe",
+   "mandante": "Getafe",
+   "visitante": "Levante",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
@@ -3525,12 +3535,12 @@
    "data": "2026-12-20",
    "hora": "20:00",
    "rodada": "",
-   "local": "Estadio Coliseum",
-   "cidade": "Getafe",
-   "mandante": "Getafe",
-   "visitante": "Levante",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+   "local": "Riazor",
+   "cidade": "La Coruña",
+   "mandante": "Deportivo",
+   "visitante": "Real Madrid",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
