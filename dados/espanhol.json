@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-04T21:46:13.421Z",
+ "atualizado": "2026-12-05T03:15:19.322Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -109,6 +109,20 @@
   {
    "posicao": 8,
    "grupo": "",
+   "time": "Alavés",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+   "pontos": 20,
+   "jogos": 15,
+   "vitorias": 5,
+   "empates": 5,
+   "derrotas": 5,
+   "golsPro": 22,
+   "golsContra": 21,
+   "saldo": 1
+  },
+  {
+   "posicao": 9,
+   "grupo": "",
    "time": "Athletic Bilbao",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
    "pontos": 19,
@@ -119,20 +133,6 @@
    "golsPro": 19,
    "golsContra": 15,
    "saldo": 4
-  },
-  {
-   "posicao": 9,
-   "grupo": "",
-   "time": "Alavés",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-   "pontos": 19,
-   "jogos": 14,
-   "vitorias": 5,
-   "empates": 4,
-   "derrotas": 5,
-   "golsPro": 20,
-   "golsContra": 19,
-   "saldo": 1
   },
   {
    "posicao": 10,
@@ -153,13 +153,13 @@
    "grupo": "",
    "time": "Espanyol",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-   "pontos": 16,
-   "jogos": 14,
+   "pontos": 17,
+   "jogos": 15,
    "vitorias": 4,
-   "empates": 4,
+   "empates": 5,
    "derrotas": 6,
-   "golsPro": 14,
-   "golsContra": 14,
+   "golsPro": 16,
+   "golsContra": 16,
    "saldo": 0
   },
   {
@@ -2979,10 +2979,10 @@
    "visitante": "Espanyol",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Second Half",
+   "golsMandante": 2,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3021,10 +3021,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-05",
@@ -3040,10 +3041,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-05",
@@ -3059,10 +3061,11 @@
    "golsVisitante": null,
    "encerrado": false,
    "situacao": "Scheduled",
-   "conferencia": "sozinho",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-06",
