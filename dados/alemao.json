@@ -6,10 +6,24 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-06T09:59:03.563Z",
+ "atualizado": "2026-12-06T18:34:08.917Z",
  "classificacao": [
   {
    "posicao": 1,
+   "grupo": "",
+   "time": "Borussia Dortmund",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "pontos": 27,
+   "jogos": 12,
+   "vitorias": 8,
+   "empates": 3,
+   "derrotas": 1,
+   "golsPro": 19,
+   "golsContra": 9,
+   "saldo": 10
+  },
+  {
+   "posicao": 2,
    "grupo": "",
    "time": "Bayern de Munique",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
@@ -23,7 +37,7 @@
    "saldo": 21
   },
   {
-   "posicao": 2,
+   "posicao": 3,
    "grupo": "",
    "time": "Bayer Leverkusen",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
@@ -37,7 +51,7 @@
    "saldo": 10
   },
   {
-   "posicao": 3,
+   "posicao": 4,
    "grupo": "",
    "time": "Freiburg",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
@@ -49,20 +63,6 @@
    "golsPro": 24,
    "golsContra": 13,
    "saldo": 11
-  },
-  {
-   "posicao": 4,
-   "grupo": "",
-   "time": "Borussia Dortmund",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-   "pontos": 24,
-   "jogos": 11,
-   "vitorias": 7,
-   "empates": 3,
-   "derrotas": 1,
-   "golsPro": 18,
-   "golsContra": 9,
-   "saldo": 9
   },
   {
    "posicao": 5,
@@ -137,6 +137,20 @@
   {
    "posicao": 10,
    "grupo": "",
+   "time": "Elversberg",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+   "pontos": 16,
+   "jogos": 12,
+   "vitorias": 5,
+   "empates": 1,
+   "derrotas": 6,
+   "golsPro": 22,
+   "golsContra": 26,
+   "saldo": -4
+  },
+  {
+   "posicao": 11,
+   "grupo": "",
    "time": "Hamburgo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
    "pontos": 16,
@@ -149,21 +163,21 @@
    "saldo": -13
   },
   {
-   "posicao": 11,
+   "posicao": 12,
    "grupo": "",
    "time": "Stuttgart",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
    "pontos": 14,
-   "jogos": 11,
+   "jogos": 12,
    "vitorias": 4,
    "empates": 2,
-   "derrotas": 5,
-   "golsPro": 17,
-   "golsContra": 17,
-   "saldo": 0
+   "derrotas": 6,
+   "golsPro": 19,
+   "golsContra": 22,
+   "saldo": -3
   },
   {
-   "posicao": 12,
+   "posicao": 13,
    "grupo": "",
    "time": "Hoffenheim",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
@@ -175,20 +189,6 @@
    "golsPro": 17,
    "golsContra": 23,
    "saldo": -6
-  },
-  {
-   "posicao": 13,
-   "grupo": "",
-   "time": "Elversberg",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-   "pontos": 13,
-   "jogos": 11,
-   "vitorias": 4,
-   "empates": 1,
-   "derrotas": 6,
-   "golsPro": 17,
-   "golsContra": 24,
-   "saldo": -7
   },
   {
    "posicao": 14,
@@ -224,13 +224,13 @@
    "time": "Schalke 04",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
    "pontos": 7,
-   "jogos": 11,
+   "jogos": 12,
    "vitorias": 1,
    "empates": 4,
-   "derrotas": 6,
+   "derrotas": 7,
    "golsPro": 6,
-   "golsContra": 19,
-   "saldo": -13
+   "golsContra": 20,
+   "saldo": -14
   },
   {
    "posicao": 17,
@@ -2286,10 +2286,10 @@
    "visitante": "Borussia Dortmund",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2305,10 +2305,10 @@
    "visitante": "Stuttgart",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 5,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

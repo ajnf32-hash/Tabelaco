@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-06T09:58:59.293Z",
+ "atualizado": "2026-12-06T18:34:03.102Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -27,13 +27,13 @@
    "grupo": "",
    "time": "Real Madrid",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-   "pontos": 36,
-   "jogos": 15,
+   "pontos": 37,
+   "jogos": 16,
    "vitorias": 12,
-   "empates": 0,
+   "empates": 1,
    "derrotas": 3,
-   "golsPro": 38,
-   "golsContra": 13,
+   "golsPro": 39,
+   "golsContra": 14,
    "saldo": 25
   },
   {
@@ -123,6 +123,20 @@
   {
    "posicao": 9,
    "grupo": "",
+   "time": "Athletic Bilbao",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "pontos": 20,
+   "jogos": 14,
+   "vitorias": 5,
+   "empates": 5,
+   "derrotas": 4,
+   "golsPro": 20,
+   "golsContra": 16,
+   "saldo": 4
+  },
+  {
+   "posicao": 10,
+   "grupo": "",
    "time": "Alavés",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
    "pontos": 20,
@@ -135,21 +149,21 @@
    "saldo": 1
   },
   {
-   "posicao": 10,
+   "posicao": 11,
    "grupo": "",
-   "time": "Athletic Bilbao",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "time": "Osasuna",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
    "pontos": 19,
-   "jogos": 13,
+   "jogos": 15,
    "vitorias": 5,
    "empates": 4,
-   "derrotas": 4,
-   "golsPro": 19,
-   "golsContra": 15,
-   "saldo": 4
+   "derrotas": 6,
+   "golsPro": 16,
+   "golsContra": 24,
+   "saldo": -8
   },
   {
-   "posicao": 11,
+   "posicao": 12,
    "grupo": "",
    "time": "Rayo Vallecano",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
@@ -163,7 +177,7 @@
    "saldo": -5
   },
   {
-   "posicao": 12,
+   "posicao": 13,
    "grupo": "",
    "time": "Deportivo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
@@ -177,7 +191,7 @@
    "saldo": -4
   },
   {
-   "posicao": 13,
+   "posicao": 14,
    "grupo": "",
    "time": "Espanyol",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
@@ -189,20 +203,6 @@
    "golsPro": 16,
    "golsContra": 16,
    "saldo": 0
-  },
-  {
-   "posicao": 14,
-   "grupo": "",
-   "time": "Osasuna",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-   "pontos": 16,
-   "jogos": 14,
-   "vitorias": 4,
-   "empates": 4,
-   "derrotas": 6,
-   "golsPro": 14,
-   "golsContra": 24,
-   "saldo": -10
   },
   {
    "posicao": 15,
@@ -266,13 +266,13 @@
    "time": "Elche",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
    "pontos": 11,
-   "jogos": 14,
+   "jogos": 15,
    "vitorias": 2,
    "empates": 5,
-   "derrotas": 7,
+   "derrotas": 8,
    "golsPro": 17,
-   "golsContra": 24,
-   "saldo": -7
+   "golsContra": 26,
+   "saldo": -9
   },
   {
    "posicao": 20,
@@ -3074,10 +3074,10 @@
    "visitante": "Elche",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3093,10 +3093,10 @@
    "visitante": "Real Madrid",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3115,7 +3115,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "Halftime",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

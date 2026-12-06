@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-06T09:59:04.542Z",
+ "atualizado": "2026-12-06T18:34:10.404Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -39,6 +39,20 @@
   {
    "posicao": 3,
    "grupo": "",
+   "time": "Lyon",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "pontos": 23,
+   "jogos": 13,
+   "vitorias": 7,
+   "empates": 2,
+   "derrotas": 4,
+   "golsPro": 19,
+   "golsContra": 13,
+   "saldo": 6
+  },
+  {
+   "posicao": 4,
+   "grupo": "",
    "time": "Monaco",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
    "pontos": 23,
@@ -51,7 +65,7 @@
    "saldo": 5
   },
   {
-   "posicao": 4,
+   "posicao": 5,
    "grupo": "",
    "time": "Lille",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -65,7 +79,7 @@
    "saldo": 5
   },
   {
-   "posicao": 5,
+   "posicao": 6,
    "grupo": "",
    "time": "Marselha",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
@@ -79,21 +93,21 @@
    "saldo": 9
   },
   {
-   "posicao": 6,
+   "posicao": 7,
    "grupo": "",
    "time": "Brest",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
    "pontos": 21,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 6,
    "empates": 3,
-   "derrotas": 3,
-   "golsPro": 20,
-   "golsContra": 12,
-   "saldo": 8
+   "derrotas": 4,
+   "golsPro": 23,
+   "golsContra": 16,
+   "saldo": 7
   },
   {
-   "posicao": 7,
+   "posicao": 8,
    "grupo": "",
    "time": "Nice",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
@@ -107,21 +121,21 @@
    "saldo": 5
   },
   {
-   "posicao": 8,
+   "posicao": 9,
    "grupo": "",
-   "time": "Lyon",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "time": "Rennes",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
    "pontos": 20,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 6,
    "empates": 2,
-   "derrotas": 4,
-   "golsPro": 17,
-   "golsContra": 12,
-   "saldo": 5
+   "derrotas": 5,
+   "golsPro": 28,
+   "golsContra": 28,
+   "saldo": 0
   },
   {
-   "posicao": 9,
+   "posicao": 10,
    "grupo": "",
    "time": "Lorient",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
@@ -135,7 +149,7 @@
    "saldo": 1
   },
   {
-   "posicao": 10,
+   "posicao": 11,
    "grupo": "",
    "time": "Lens",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
@@ -147,20 +161,6 @@
    "golsPro": 23,
    "golsContra": 19,
    "saldo": 4
-  },
-  {
-   "posicao": 11,
-   "grupo": "",
-   "time": "Rennes",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-   "pontos": 17,
-   "jogos": 12,
-   "vitorias": 5,
-   "empates": 2,
-   "derrotas": 5,
-   "golsPro": 24,
-   "golsContra": 25,
-   "saldo": -1
   },
   {
    "posicao": 12,
@@ -224,13 +224,13 @@
    "time": "Troyes",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
    "pontos": 11,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 3,
    "empates": 2,
-   "derrotas": 7,
-   "golsPro": 11,
-   "golsContra": 22,
-   "saldo": -11
+   "derrotas": 8,
+   "golsPro": 12,
+   "golsContra": 24,
+   "saldo": -12
   },
   {
    "posicao": 17,
@@ -2438,10 +2438,10 @@
    "visitante": "Lyon",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2457,10 +2457,10 @@
    "visitante": "Brest",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 4,
+   "golsVisitante": 3,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
