@@ -6,21 +6,21 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-05T20:46:12.519Z",
+ "atualizado": "2026-12-06T01:59:39.747Z",
  "classificacao": [
   {
    "posicao": 1,
    "grupo": "",
    "time": "Barcelona",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "pontos": 42,
-   "jogos": 15,
-   "vitorias": 14,
+   "pontos": 45,
+   "jogos": 16,
+   "vitorias": 15,
    "empates": 0,
    "derrotas": 1,
-   "golsPro": 58,
-   "golsContra": 17,
-   "saldo": 41
+   "golsPro": 62,
+   "golsContra": 18,
+   "saldo": 44
   },
   {
    "posicao": 2,
@@ -238,13 +238,13 @@
    "time": "Celta Vigo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
    "pontos": 13,
-   "jogos": 14,
+   "jogos": 15,
    "vitorias": 2,
    "empates": 7,
-   "derrotas": 5,
-   "golsPro": 12,
-   "golsContra": 14,
-   "saldo": -2
+   "derrotas": 6,
+   "golsPro": 13,
+   "golsContra": 18,
+   "saldo": -5
   },
   {
    "posicao": 18,
@@ -2755,7 +2755,7 @@
    "golsVisitante": 3,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3055,10 +3055,10 @@
    "visitante": "Celta Vigo",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "First Half",
+   "golsMandante": 4,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
