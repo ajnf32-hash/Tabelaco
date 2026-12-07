@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-06T18:34:10.404Z",
+ "atualizado": "2026-12-07T00:50:10.795Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -25,6 +25,20 @@
   {
    "posicao": 2,
    "grupo": "",
+   "time": "Marselha",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "pontos": 24,
+   "jogos": 13,
+   "vitorias": 8,
+   "empates": 0,
+   "derrotas": 5,
+   "golsPro": 27,
+   "golsContra": 17,
+   "saldo": 10
+  },
+  {
+   "posicao": 3,
+   "grupo": "",
    "time": "Paris FC",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
    "pontos": 24,
@@ -37,7 +51,7 @@
    "saldo": 10
   },
   {
-   "posicao": 3,
+   "posicao": 4,
    "grupo": "",
    "time": "Lyon",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
@@ -51,7 +65,7 @@
    "saldo": 6
   },
   {
-   "posicao": 4,
+   "posicao": 5,
    "grupo": "",
    "time": "Monaco",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
@@ -65,7 +79,7 @@
    "saldo": 5
   },
   {
-   "posicao": 5,
+   "posicao": 6,
    "grupo": "",
    "time": "Lille",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
@@ -77,20 +91,6 @@
    "golsPro": 16,
    "golsContra": 11,
    "saldo": 5
-  },
-  {
-   "posicao": 6,
-   "grupo": "",
-   "time": "Marselha",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-   "pontos": 21,
-   "jogos": 12,
-   "vitorias": 7,
-   "empates": 0,
-   "derrotas": 5,
-   "golsPro": 26,
-   "golsContra": 17,
-   "saldo": 9
   },
   {
    "posicao": 7,
@@ -112,13 +112,13 @@
    "time": "Nice",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
    "pontos": 20,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 6,
    "empates": 2,
-   "derrotas": 4,
+   "derrotas": 5,
    "golsPro": 21,
-   "golsContra": 16,
-   "saldo": 5
+   "golsContra": 17,
+   "saldo": 4
   },
   {
    "posicao": 9,
@@ -2176,7 +2176,7 @@
    "golsVisitante": 5,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2195,7 +2195,7 @@
    "golsVisitante": 3,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2214,7 +2214,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2233,7 +2233,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2252,7 +2252,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2476,10 +2476,10 @@
    "visitante": "Nice",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

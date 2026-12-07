@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-06T18:34:07.310Z",
+ "atualizado": "2026-12-07T00:50:08.032Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -55,14 +55,14 @@
    "grupo": "",
    "time": "Milan",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-   "pontos": 30,
-   "jogos": 13,
-   "vitorias": 9,
+   "pontos": 33,
+   "jogos": 14,
+   "vitorias": 10,
    "empates": 3,
    "derrotas": 1,
-   "golsPro": 29,
+   "golsPro": 30,
    "golsContra": 14,
-   "saldo": 15
+   "saldo": 16
   },
   {
    "posicao": 5,
@@ -95,6 +95,20 @@
   {
    "posicao": 7,
    "grupo": "",
+   "time": "Juventus",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "pontos": 24,
+   "jogos": 14,
+   "vitorias": 7,
+   "empates": 3,
+   "derrotas": 4,
+   "golsPro": 23,
+   "golsContra": 15,
+   "saldo": 8
+  },
+  {
+   "posicao": 8,
+   "grupo": "",
    "time": "Bologna",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
    "pontos": 22,
@@ -105,20 +119,6 @@
    "golsPro": 18,
    "golsContra": 15,
    "saldo": 3
-  },
-  {
-   "posicao": 8,
-   "grupo": "",
-   "time": "Juventus",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-   "pontos": 21,
-   "jogos": 13,
-   "vitorias": 6,
-   "empates": 3,
-   "derrotas": 4,
-   "golsPro": 19,
-   "golsContra": 15,
-   "saldo": 4
   },
   {
    "posicao": 9,
@@ -235,20 +235,6 @@
   {
    "posicao": 17,
    "grupo": "",
-   "time": "Udinese",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-   "pontos": 9,
-   "jogos": 13,
-   "vitorias": 2,
-   "empates": 3,
-   "derrotas": 8,
-   "golsPro": 14,
-   "golsContra": 26,
-   "saldo": -12
-  },
-  {
-   "posicao": 18,
-   "grupo": "",
    "time": "Sassuolo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
    "pontos": 9,
@@ -261,18 +247,32 @@
    "saldo": -15
   },
   {
+   "posicao": 18,
+   "grupo": "",
+   "time": "Udinese",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "pontos": 9,
+   "jogos": 14,
+   "vitorias": 2,
+   "empates": 3,
+   "derrotas": 9,
+   "golsPro": 14,
+   "golsContra": 30,
+   "saldo": -16
+  },
+  {
    "posicao": 19,
    "grupo": "",
    "time": "Parma",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
    "pontos": 8,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 2,
    "empates": 2,
-   "derrotas": 9,
+   "derrotas": 10,
    "golsPro": 10,
-   "golsContra": 25,
-   "saldo": -15
+   "golsContra": 26,
+   "saldo": -16
   },
   {
    "posicao": 20,
@@ -2603,7 +2603,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2622,7 +2622,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2641,7 +2641,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2884,10 +2884,10 @@
    "visitante": "Udinese",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Second Half",
+   "golsMandante": 4,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2903,10 +2903,10 @@
    "visitante": "Parma",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
