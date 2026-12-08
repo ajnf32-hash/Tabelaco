@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-08T08:23:02.971Z",
+ "atualizado": "2026-12-08T20:40:36.963Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -207,6 +207,20 @@
   {
    "posicao": 15,
    "grupo": "",
+   "time": "Villarreal",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "pontos": 9,
+   "jogos": 6,
+   "vitorias": 3,
+   "empates": 0,
+   "derrotas": 3,
+   "golsPro": 13,
+   "golsContra": 16,
+   "saldo": -3
+  },
+  {
+   "posicao": 16,
+   "grupo": "",
    "time": "Bayern de Munique",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
    "pontos": 8,
@@ -219,7 +233,7 @@
    "saldo": 6
   },
   {
-   "posicao": 16,
+   "posicao": 17,
    "grupo": "",
    "time": "Fenerbahce",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
@@ -233,7 +247,7 @@
    "saldo": -4
   },
   {
-   "posicao": 17,
+   "posicao": 18,
    "grupo": "",
    "time": "Stuttgart",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
@@ -247,7 +261,7 @@
    "saldo": 1
   },
   {
-   "posicao": 18,
+   "posicao": 19,
    "grupo": "",
    "time": "Atlético de Madrid",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
@@ -261,7 +275,7 @@
    "saldo": 1
   },
   {
-   "posicao": 19,
+   "posicao": 20,
    "grupo": "",
    "time": "Manchester United",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -275,7 +289,21 @@
    "saldo": 0
   },
   {
-   "posicao": 20,
+   "posicao": 21,
+   "grupo": "",
+   "time": "Viking FK",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+   "pontos": 7,
+   "jogos": 6,
+   "vitorias": 2,
+   "empates": 1,
+   "derrotas": 3,
+   "golsPro": 12,
+   "golsContra": 14,
+   "saldo": -2
+  },
+  {
+   "posicao": 22,
    "grupo": "",
    "time": "Bodo/Glimt",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
@@ -289,7 +317,7 @@
    "saldo": -4
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "grupo": "",
    "time": "LASK",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
@@ -303,7 +331,7 @@
    "saldo": 0
   },
   {
-   "posicao": 22,
+   "posicao": 24,
    "grupo": "",
    "time": "Porto",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
@@ -317,7 +345,7 @@
    "saldo": 0
   },
   {
-   "posicao": 23,
+   "posicao": 25,
    "grupo": "",
    "time": "RB Leipzig",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
@@ -331,21 +359,7 @@
    "saldo": -4
   },
   {
-   "posicao": 24,
-   "grupo": "",
-   "time": "Villarreal",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-   "pontos": 6,
-   "jogos": 5,
-   "vitorias": 2,
-   "empates": 0,
-   "derrotas": 3,
-   "golsPro": 9,
-   "golsContra": 14,
-   "saldo": -5
-  },
-  {
-   "posicao": 25,
+   "posicao": 26,
    "grupo": "",
    "time": "Roma",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
@@ -359,7 +373,7 @@
    "saldo": 2
   },
   {
-   "posicao": 26,
+   "posicao": 27,
    "grupo": "",
    "time": "Shakhtar Donetsk",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
@@ -371,20 +385,6 @@
    "golsPro": 4,
    "golsContra": 5,
    "saldo": -1
-  },
-  {
-   "posicao": 27,
-   "grupo": "",
-   "time": "Viking FK",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-   "pontos": 4,
-   "jogos": 5,
-   "vitorias": 1,
-   "empates": 1,
-   "derrotas": 3,
-   "golsPro": 9,
-   "golsContra": 12,
-   "saldo": -3
   },
   {
    "posicao": 28,
@@ -448,13 +448,13 @@
    "time": "Feyenoord Rotterdam",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
    "pontos": 3,
-   "jogos": 5,
+   "jogos": 6,
    "vitorias": 1,
    "empates": 0,
-   "derrotas": 4,
-   "golsPro": 4,
-   "golsContra": 12,
-   "saldo": -8
+   "derrotas": 5,
+   "golsPro": 6,
+   "golsContra": 15,
+   "saldo": -9
   },
   {
    "posicao": 33,
@@ -462,13 +462,13 @@
    "time": "Sabah FK",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
    "pontos": 3,
-   "jogos": 5,
+   "jogos": 6,
    "vitorias": 1,
    "empates": 0,
-   "derrotas": 4,
-   "golsPro": 5,
-   "golsContra": 14,
-   "saldo": -9
+   "derrotas": 5,
+   "golsPro": 7,
+   "golsContra": 18,
+   "saldo": -11
   },
   {
    "posicao": 34,
@@ -2234,14 +2234,15 @@
    "visitante": "Feyenoord Rotterdam",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "golsMandante": 3,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2253,14 +2254,15 @@
    "visitante": "Sabah FK",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "golsMandante": 4,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2275,11 +2277,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2294,11 +2297,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2313,11 +2317,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2332,11 +2337,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2351,11 +2357,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2370,11 +2377,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-08",
@@ -2389,11 +2397,12 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
+   "situacao": "First Half",
    "fontes": [
-    "espn"
-   ]
+    "espn",
+    "fotmob"
+   ],
+   "conferencia": "confirmado"
   },
   {
    "data": "2026-12-09",
