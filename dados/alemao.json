@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-11T17:24:21.218Z",
+ "atualizado": "2026-12-12T08:54:32.137Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -154,13 +154,13 @@
    "time": "Hamburgo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
    "pontos": 16,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 5,
    "empates": 1,
-   "derrotas": 6,
-   "golsPro": 12,
-   "golsContra": 25,
-   "saldo": -13
+   "derrotas": 7,
+   "golsPro": 13,
+   "golsContra": 28,
+   "saldo": -15
   },
   {
    "posicao": 12,
@@ -223,14 +223,14 @@
    "grupo": "",
    "time": "Schalke 04",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "pontos": 7,
-   "jogos": 12,
-   "vitorias": 1,
+   "pontos": 10,
+   "jogos": 13,
+   "vitorias": 2,
    "empates": 4,
    "derrotas": 7,
-   "golsPro": 6,
-   "golsContra": 20,
-   "saldo": -14
+   "golsPro": 9,
+   "golsContra": 21,
+   "saldo": -12
   },
   {
    "posicao": 17,
@@ -2324,10 +2324,10 @@
    "visitante": "Schalke 04",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
