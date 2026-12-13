@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-13T00:46:18.576Z",
+ "atualizado": "2026-12-13T14:00:39.967Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3286,7 +3286,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "Halftime",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
