@@ -6,21 +6,21 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-12T08:54:33.282Z",
+ "atualizado": "2026-12-13T00:46:24.867Z",
  "classificacao": [
   {
    "posicao": 1,
    "grupo": "",
    "time": "Paris Saint-Germain",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-   "pontos": 32,
-   "jogos": 13,
-   "vitorias": 10,
+   "pontos": 35,
+   "jogos": 14,
+   "vitorias": 11,
    "empates": 2,
    "derrotas": 1,
-   "golsPro": 29,
+   "golsPro": 31,
    "golsContra": 12,
-   "saldo": 17
+   "saldo": 19
   },
   {
    "posicao": 2,
@@ -42,13 +42,13 @@
    "time": "Paris FC",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
    "pontos": 24,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 7,
    "empates": 3,
-   "derrotas": 3,
+   "derrotas": 4,
    "golsPro": 21,
-   "golsContra": 11,
-   "saldo": 10
+   "golsContra": 13,
+   "saldo": 8
   },
   {
    "posicao": 4,
@@ -98,30 +98,44 @@
    "time": "Brest",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
    "pontos": 21,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 6,
    "empates": 3,
-   "derrotas": 4,
+   "derrotas": 5,
    "golsPro": 23,
-   "golsContra": 16,
-   "saldo": 7
+   "golsContra": 17,
+   "saldo": 6
   },
   {
    "posicao": 8,
    "grupo": "",
-   "time": "Nice",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "time": "Lens",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
    "pontos": 20,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 6,
    "empates": 2,
-   "derrotas": 5,
-   "golsPro": 21,
-   "golsContra": 17,
-   "saldo": 4
+   "derrotas": 6,
+   "golsPro": 25,
+   "golsContra": 20,
+   "saldo": 5
   },
   {
    "posicao": 9,
+   "grupo": "",
+   "time": "Nice",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "pontos": 20,
+   "jogos": 14,
+   "vitorias": 6,
+   "empates": 2,
+   "derrotas": 6,
+   "golsPro": 22,
+   "golsContra": 19,
+   "saldo": 3
+  },
+  {
+   "posicao": 10,
    "grupo": "",
    "time": "Rennes",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
@@ -135,7 +149,7 @@
    "saldo": 0
   },
   {
-   "posicao": 10,
+   "posicao": 11,
    "grupo": "",
    "time": "Lorient",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
@@ -149,7 +163,7 @@
    "saldo": 1
   },
   {
-   "posicao": 11,
+   "posicao": 12,
    "grupo": "",
    "time": "Toulouse",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
@@ -163,49 +177,49 @@
    "saldo": 0
   },
   {
-   "posicao": 12,
-   "grupo": "",
-   "time": "Lens",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-   "pontos": 17,
-   "jogos": 13,
-   "vitorias": 5,
-   "empates": 2,
-   "derrotas": 6,
-   "golsPro": 23,
-   "golsContra": 19,
-   "saldo": 4
-  },
-  {
    "posicao": 13,
    "grupo": "",
    "time": "Le Mans",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
    "pontos": 15,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 3,
    "empates": 6,
-   "derrotas": 4,
+   "derrotas": 5,
    "golsPro": 17,
-   "golsContra": 22,
-   "saldo": -5
+   "golsContra": 24,
+   "saldo": -7
   },
   {
    "posicao": 14,
    "grupo": "",
-   "time": "Strasbourg",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-   "pontos": 13,
-   "jogos": 13,
+   "time": "Troyes",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "pontos": 14,
+   "jogos": 14,
    "vitorias": 4,
-   "empates": 1,
+   "empates": 2,
    "derrotas": 8,
-   "golsPro": 21,
-   "golsContra": 26,
-   "saldo": -5
+   "golsPro": 13,
+   "golsContra": 24,
+   "saldo": -11
   },
   {
    "posicao": 15,
+   "grupo": "",
+   "time": "Strasbourg",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "pontos": 13,
+   "jogos": 14,
+   "vitorias": 4,
+   "empates": 1,
+   "derrotas": 9,
+   "golsPro": 21,
+   "golsContra": 27,
+   "saldo": -6
+  },
+  {
+   "posicao": 16,
    "grupo": "",
    "time": "Auxerre",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
@@ -219,46 +233,32 @@
    "saldo": -13
   },
   {
-   "posicao": 16,
-   "grupo": "",
-   "time": "Troyes",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-   "pontos": 11,
-   "jogos": 13,
-   "vitorias": 3,
-   "empates": 2,
-   "derrotas": 8,
-   "golsPro": 12,
-   "golsContra": 24,
-   "saldo": -12
-  },
-  {
    "posicao": 17,
    "grupo": "",
    "time": "Angers",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-   "pontos": 8,
-   "jogos": 13,
-   "vitorias": 2,
+   "pontos": 11,
+   "jogos": 14,
+   "vitorias": 3,
    "empates": 2,
    "derrotas": 9,
-   "golsPro": 12,
+   "golsPro": 13,
    "golsContra": 30,
-   "saldo": -18
+   "saldo": -17
   },
   {
    "posicao": 18,
    "grupo": "",
    "time": "Le Havre",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-   "pontos": 5,
-   "jogos": 13,
-   "vitorias": 1,
+   "pontos": 8,
+   "jogos": 14,
+   "vitorias": 2,
    "empates": 2,
    "derrotas": 10,
-   "golsPro": 12,
+   "golsPro": 14,
    "golsContra": 28,
-   "saldo": -16
+   "saldo": -14
   }
  ],
  "jogos": [
@@ -2328,7 +2328,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2514,10 +2514,10 @@
    "visitante": "Paris FC",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2533,10 +2533,10 @@
    "visitante": "Strasbourg",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2552,10 +2552,10 @@
    "visitante": "Troyes",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2571,10 +2571,10 @@
    "visitante": "Le Mans",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2590,10 +2590,10 @@
    "visitante": "Lens",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
