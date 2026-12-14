@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-13T14:00:44.861Z",
+ "atualizado": "2026-12-14T04:54:22.763Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -25,44 +25,44 @@
   {
    "posicao": 2,
    "grupo": "",
-   "time": "Bayern de Munique",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-   "pontos": 26,
-   "jogos": 12,
-   "vitorias": 7,
-   "empates": 5,
-   "derrotas": 0,
-   "golsPro": 31,
-   "golsContra": 10,
-   "saldo": 21
+   "time": "Bayer Leverkusen",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+   "pontos": 28,
+   "jogos": 13,
+   "vitorias": 9,
+   "empates": 1,
+   "derrotas": 3,
+   "golsPro": 32,
+   "golsContra": 19,
+   "saldo": 13
   },
   {
    "posicao": 3,
    "grupo": "",
-   "time": "Bayer Leverkusen",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-   "pontos": 25,
-   "jogos": 12,
+   "time": "Freiburg",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+   "pontos": 27,
+   "jogos": 13,
    "vitorias": 8,
-   "empates": 1,
-   "derrotas": 3,
-   "golsPro": 29,
-   "golsContra": 19,
-   "saldo": 10
+   "empates": 3,
+   "derrotas": 2,
+   "golsPro": 28,
+   "golsContra": 14,
+   "saldo": 14
   },
   {
    "posicao": 4,
    "grupo": "",
-   "time": "Freiburg",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-   "pontos": 24,
-   "jogos": 12,
+   "time": "Bayern de Munique",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "pontos": 26,
+   "jogos": 13,
    "vitorias": 7,
-   "empates": 3,
-   "derrotas": 2,
-   "golsPro": 24,
+   "empates": 5,
+   "derrotas": 1,
+   "golsPro": 32,
    "golsContra": 13,
-   "saldo": 11
+   "saldo": 19
   },
   {
    "posicao": 5,
@@ -112,13 +112,13 @@
    "time": "Werder Bremen",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
    "pontos": 19,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 5,
    "empates": 4,
-   "derrotas": 3,
+   "derrotas": 4,
    "golsPro": 25,
-   "golsContra": 20,
-   "saldo": 5
+   "golsContra": 23,
+   "saldo": 2
   },
   {
    "posicao": 9,
@@ -154,16 +154,30 @@
    "time": "Mainz",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
    "pontos": 16,
-   "jogos": 12,
+   "jogos": 13,
    "vitorias": 5,
    "empates": 1,
-   "derrotas": 6,
-   "golsPro": 24,
-   "golsContra": 24,
-   "saldo": 0
+   "derrotas": 7,
+   "golsPro": 25,
+   "golsContra": 28,
+   "saldo": -3
   },
   {
    "posicao": 12,
+   "grupo": "",
+   "time": "Hoffenheim",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "pontos": 16,
+   "jogos": 13,
+   "vitorias": 5,
+   "empates": 1,
+   "derrotas": 7,
+   "golsPro": 20,
+   "golsContra": 24,
+   "saldo": -4
+  },
+  {
+   "posicao": 13,
    "grupo": "",
    "time": "Hamburgo",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
@@ -177,7 +191,7 @@
    "saldo": -15
   },
   {
-   "posicao": 13,
+   "posicao": 14,
    "grupo": "",
    "time": "Colônia",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
@@ -189,20 +203,6 @@
    "golsPro": 20,
    "golsContra": 18,
    "saldo": 2
-  },
-  {
-   "posicao": 14,
-   "grupo": "",
-   "time": "Hoffenheim",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-   "pontos": 13,
-   "jogos": 12,
-   "vitorias": 4,
-   "empates": 1,
-   "derrotas": 7,
-   "golsPro": 17,
-   "golsContra": 23,
-   "saldo": -6
   },
   {
    "posicao": 15,
@@ -2176,7 +2176,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2195,7 +2195,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2214,7 +2214,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2233,7 +2233,7 @@
    "golsVisitante": 3,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2252,7 +2252,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2271,7 +2271,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -2438,10 +2438,10 @@
    "visitante": "Freiburg",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 4,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2457,10 +2457,10 @@
    "visitante": "Bayern de Munique",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 3,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -2476,10 +2476,10 @@
    "visitante": "Bayer Leverkusen",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 3,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
