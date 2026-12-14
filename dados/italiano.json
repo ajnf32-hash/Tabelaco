@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-14T04:54:21.774Z",
+ "atualizado": "2026-12-14T21:52:56.552Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -98,13 +98,13 @@
    "time": "Juventus",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
    "pontos": 24,
-   "jogos": 14,
+   "jogos": 15,
    "vitorias": 7,
    "empates": 3,
-   "derrotas": 4,
-   "golsPro": 23,
-   "golsContra": 15,
-   "saldo": 8
+   "derrotas": 5,
+   "golsPro": 24,
+   "golsContra": 17,
+   "saldo": 7
   },
   {
    "posicao": 8,
@@ -123,6 +123,20 @@
   {
    "posicao": 9,
    "grupo": "",
+   "time": "Atalanta",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "pontos": 22,
+   "jogos": 15,
+   "vitorias": 6,
+   "empates": 4,
+   "derrotas": 5,
+   "golsPro": 28,
+   "golsContra": 27,
+   "saldo": 1
+  },
+  {
+   "posicao": 10,
+   "grupo": "",
    "time": "Napoli",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
    "pontos": 20,
@@ -135,32 +149,18 @@
    "saldo": 4
   },
   {
-   "posicao": 10,
-   "grupo": "",
-   "time": "Atalanta",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-   "pontos": 19,
-   "jogos": 14,
-   "vitorias": 5,
-   "empates": 4,
-   "derrotas": 5,
-   "golsPro": 25,
-   "golsContra": 27,
-   "saldo": -2
-  },
-  {
    "posicao": 11,
    "grupo": "",
    "time": "Genoa",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
    "pontos": 17,
-   "jogos": 14,
+   "jogos": 15,
    "vitorias": 5,
    "empates": 2,
-   "derrotas": 7,
+   "derrotas": 8,
    "golsPro": 15,
-   "golsContra": 22,
-   "saldo": -7
+   "golsContra": 25,
+   "saldo": -10
   },
   {
    "posicao": 12,
@@ -179,6 +179,20 @@
   {
    "posicao": 13,
    "grupo": "",
+   "time": "Monza",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "pontos": 16,
+   "jogos": 15,
+   "vitorias": 5,
+   "empates": 1,
+   "derrotas": 9,
+   "golsPro": 24,
+   "golsContra": 30,
+   "saldo": -6
+  },
+  {
+   "posicao": 14,
+   "grupo": "",
    "time": "Torino",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
    "pontos": 16,
@@ -189,20 +203,6 @@
    "golsPro": 21,
    "golsContra": 25,
    "saldo": -4
-  },
-  {
-   "posicao": 14,
-   "grupo": "",
-   "time": "Monza",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-   "pontos": 13,
-   "jogos": 14,
-   "vitorias": 4,
-   "empates": 1,
-   "derrotas": 9,
-   "golsPro": 22,
-   "golsContra": 29,
-   "saldo": -7
   },
   {
    "posicao": 15,
@@ -3112,10 +3112,10 @@
    "visitante": "Genoa",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3131,10 +3131,10 @@
    "visitante": "Monza",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
