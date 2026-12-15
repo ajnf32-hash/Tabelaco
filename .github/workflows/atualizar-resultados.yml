@@ -5,7 +5,9 @@ on:
   schedule:
     # De 30 em 30 minutos. Jogo de futebol dura ~2h; meia hora depois do apito
     # final as duas fontes já publicaram o placar com folga.
-    - cron: '*/30 * * * *'
+    # Minutos 7 e 37, e não 0 e 30: na hora cheia e na meia hora o GitHub fica lotado e
+    # pula rodadas. Em dez/2026, com '*/30', o robô chegou a ficar 17h sem rodar.
+    - cron: '7,37 * * * *'
   workflow_dispatch:          # botão de "rodar agora" na aba Actions
 
 permissions:
