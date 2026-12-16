@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "nenhuma",
- "atualizado": "2026-12-14T21:52:13.837Z",
+ "atualizado": "2026-12-16T07:22:10.386Z",
  "classificacao": [],
  "jogos": [
   {
@@ -2931,25 +2931,6 @@
    "encerrado": true,
    "situacao": "Final Score - After Penalties",
    "conferencia": "historico",
-   "fontes": [
-    "espn"
-   ]
-  },
-  {
-   "data": "2026-12-06",
-   "hora": "19:00",
-   "rodada": "",
-   "local": "Arena BRB Mané Garrincha",
-   "cidade": "Brasília",
-   "mandante": "Grêmio",
-   "visitante": "Palmeiras",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-   "golsMandante": 1,
-   "golsVisitante": 2,
-   "encerrado": true,
-   "situacao": "Full Time",
-   "conferencia": "sozinho",
    "fontes": [
     "espn"
    ]
