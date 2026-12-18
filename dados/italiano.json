@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-18T20:29:13.748Z",
+ "atualizado": "2026-12-18T23:53:03.043Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -27,14 +27,14 @@
    "grupo": "",
    "time": "Inter de Milão",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-   "pontos": 34,
-   "jogos": 15,
-   "vitorias": 10,
+   "pontos": 37,
+   "jogos": 16,
+   "vitorias": 11,
    "empates": 4,
    "derrotas": 1,
-   "golsPro": 43,
-   "golsContra": 24,
-   "saldo": 19
+   "golsPro": 48,
+   "golsContra": 25,
+   "saldo": 23
   },
   {
    "posicao": 3,
@@ -210,13 +210,13 @@
    "time": "Lecce",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
    "pontos": 13,
-   "jogos": 15,
+   "jogos": 16,
    "vitorias": 4,
    "empates": 1,
-   "derrotas": 10,
-   "golsPro": 14,
-   "golsContra": 28,
-   "saldo": -14
+   "derrotas": 11,
+   "golsPro": 15,
+   "golsContra": 33,
+   "saldo": -18
   },
   {
    "posicao": 16,
@@ -3169,10 +3169,10 @@
    "visitante": "Inter de Milão",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "First Half",
+   "golsMandante": 1,
+   "golsVisitante": 5,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
