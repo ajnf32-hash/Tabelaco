@@ -6,21 +6,21 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-19T19:46:58.108Z",
+ "atualizado": "2026-12-19T22:58:23.196Z",
  "classificacao": [
   {
    "posicao": 1,
    "grupo": "",
    "time": "Barcelona",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "pontos": 48,
-   "jogos": 17,
-   "vitorias": 16,
+   "pontos": 51,
+   "jogos": 18,
+   "vitorias": 17,
    "empates": 0,
    "derrotas": 1,
-   "golsPro": 68,
+   "golsPro": 71,
    "golsContra": 18,
-   "saldo": 50
+   "saldo": 53
   },
   {
    "posicao": 2,
@@ -98,13 +98,13 @@
    "time": "Real Sociedad",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "pontos": 25,
-   "jogos": 17,
+   "jogos": 18,
    "vitorias": 8,
    "empates": 1,
-   "derrotas": 8,
+   "derrotas": 9,
    "golsPro": 28,
-   "golsContra": 34,
-   "saldo": -6
+   "golsContra": 37,
+   "saldo": -9
   },
   {
    "posicao": 8,
@@ -3435,10 +3435,10 @@
    "visitante": "Real Sociedad",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 3,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
