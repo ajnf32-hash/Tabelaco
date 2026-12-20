@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-20T18:48:11.915Z",
+ "atualizado": "2026-12-20T22:18:31.966Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -223,14 +223,14 @@
    "grupo": "",
    "time": "Schalke 04",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-   "pontos": 10,
-   "jogos": 13,
-   "vitorias": 2,
+   "pontos": 13,
+   "jogos": 14,
+   "vitorias": 3,
    "empates": 4,
    "derrotas": 7,
-   "golsPro": 9,
-   "golsContra": 21,
-   "saldo": -12
+   "golsPro": 11,
+   "golsContra": 22,
+   "saldo": -11
   },
   {
    "posicao": 17,
@@ -252,13 +252,13 @@
    "time": "Borussia Mönchengladbach",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
    "pontos": 6,
-   "jogos": 13,
+   "jogos": 14,
    "vitorias": 1,
    "empates": 3,
-   "derrotas": 9,
-   "golsPro": 18,
-   "golsContra": 34,
-   "saldo": -16
+   "derrotas": 10,
+   "golsPro": 19,
+   "golsContra": 36,
+   "saldo": -17
   }
  ],
  "jogos": [
@@ -2647,10 +2647,10 @@
    "visitante": "Borussia Mönchengladbach",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "In Progress",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
