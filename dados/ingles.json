@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-21T17:51:42.936Z",
+ "atualizado": "2026-12-22T00:26:04.970Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -109,6 +109,20 @@
   {
    "posicao": 8,
    "grupo": "",
+   "time": "Aston Villa",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "pontos": 25,
+   "jogos": 16,
+   "vitorias": 6,
+   "empates": 7,
+   "derrotas": 3,
+   "golsPro": 29,
+   "golsContra": 23,
+   "saldo": 6
+  },
+  {
+   "posicao": 9,
+   "grupo": "",
    "time": "Hull City",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "pontos": 24,
@@ -121,21 +135,21 @@
    "saldo": 6
   },
   {
-   "posicao": 9,
+   "posicao": 10,
    "grupo": "",
    "time": "Chelsea",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
    "pontos": 23,
-   "jogos": 15,
+   "jogos": 16,
    "vitorias": 7,
    "empates": 2,
-   "derrotas": 6,
+   "derrotas": 7,
    "golsPro": 30,
-   "golsContra": 27,
-   "saldo": 3
+   "golsContra": 29,
+   "saldo": 1
   },
   {
-   "posicao": 10,
+   "posicao": 11,
    "grupo": "",
    "time": "Bournemouth",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
@@ -147,20 +161,6 @@
    "golsPro": 22,
    "golsContra": 22,
    "saldo": 0
-  },
-  {
-   "posicao": 11,
-   "grupo": "",
-   "time": "Aston Villa",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-   "pontos": 22,
-   "jogos": 15,
-   "vitorias": 5,
-   "empates": 7,
-   "derrotas": 3,
-   "golsPro": 27,
-   "golsContra": 23,
-   "saldo": 4
   },
   {
    "posicao": 12,
@@ -3040,7 +3040,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3059,7 +3059,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3078,7 +3078,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3097,7 +3097,7 @@
    "golsVisitante": 6,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3116,7 +3116,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3321,10 +3321,10 @@
    "visitante": "Aston Villa",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 0,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3701,6 +3701,25 @@
    "visitante": "Chelsea",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-01",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Elland Road",
+   "cidade": "Leeds",
+   "mandante": "Leeds",
+   "visitante": "Everton",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

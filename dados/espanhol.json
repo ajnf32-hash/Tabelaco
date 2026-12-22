@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-21T17:51:44.270Z",
+ "atualizado": "2026-12-22T00:26:06.589Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -56,13 +56,13 @@
    "time": "Real Betis",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
    "pontos": 31,
-   "jogos": 16,
+   "jogos": 17,
    "vitorias": 9,
    "empates": 4,
-   "derrotas": 3,
-   "golsPro": 28,
-   "golsContra": 23,
-   "saldo": 5
+   "derrotas": 4,
+   "golsPro": 29,
+   "golsContra": 25,
+   "saldo": 4
   },
   {
    "posicao": 5,
@@ -95,6 +95,20 @@
   {
    "posicao": 7,
    "grupo": "",
+   "time": "Athletic Bilbao",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "pontos": 27,
+   "jogos": 17,
+   "vitorias": 7,
+   "empates": 6,
+   "derrotas": 4,
+   "golsPro": 28,
+   "golsContra": 18,
+   "saldo": 10
+  },
+  {
+   "posicao": 8,
+   "grupo": "",
    "time": "Real Sociedad",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "pontos": 25,
@@ -105,20 +119,6 @@
    "golsPro": 28,
    "golsContra": 37,
    "saldo": -9
-  },
-  {
-   "posicao": 8,
-   "grupo": "",
-   "time": "Athletic Bilbao",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-   "pontos": 24,
-   "jogos": 16,
-   "vitorias": 6,
-   "empates": 6,
-   "derrotas": 4,
-   "golsPro": 26,
-   "golsContra": 17,
-   "saldo": 9
   },
   {
    "posicao": 9,
@@ -3287,7 +3287,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3306,7 +3306,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3325,7 +3325,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3344,7 +3344,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3549,10 +3549,10 @@
    "visitante": "Real Betis",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
