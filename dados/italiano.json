@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-22T20:49:15.672Z",
+ "atualizado": "2026-12-23T01:16:55.026Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3116,7 +3116,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3135,7 +3135,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3325,6 +3325,101 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "11:30",
+   "rodada": "",
+   "local": "Unipol Domus",
+   "cidade": "Cagliari",
+   "mandante": "Cagliari",
+   "visitante": "Genoa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadio Artemio Franchi",
+   "cidade": "Firenze",
+   "mandante": "Fiorentina",
+   "visitante": "Lazio",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadio Olimpico Grande Torino",
+   "cidade": "Torino",
+   "mandante": "Torino",
+   "visitante": "Venezia",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Olimpico",
+   "cidade": "Roma",
+   "mandante": "Roma",
+   "visitante": "Frosinone",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "U-Power Stadium",
+   "cidade": "Monza",
+   "mandante": "Monza",
+   "visitante": "Milan",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

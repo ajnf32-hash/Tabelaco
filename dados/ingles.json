@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-22T20:49:10.742Z",
+ "atualizado": "2026-12-23T01:16:50.432Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3135,7 +3135,7 @@
    "golsVisitante": 0,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3720,6 +3720,139 @@
    "visitante": "Everton",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "12:30",
+   "rodada": "",
+   "local": "American Express Stadium",
+   "cidade": "Falmer",
+   "mandante": "Brighton",
+   "visitante": "Manchester United",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Emirates Stadium",
+   "cidade": "London",
+   "mandante": "Arsenal",
+   "visitante": "Ipswich Town",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Gtech Community Stadium",
+   "cidade": "Brentford",
+   "mandante": "Brentford",
+   "visitante": "Crystal Palace",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Anfield",
+   "cidade": "Liverpool",
+   "mandante": "Liverpool",
+   "visitante": "Coventry City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "The City Ground",
+   "cidade": "Nottingham",
+   "mandante": "Nottingham Forest",
+   "visitante": "Fulham",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "15:00",
+   "rodada": "",
+   "local": "Stadium of Light",
+   "cidade": "Sunderland",
+   "mandante": "Sunderland",
+   "visitante": "Hull City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "Vitality Stadium",
+   "cidade": "Bournemouth",
+   "mandante": "Bournemouth",
+   "visitante": "Aston Villa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
