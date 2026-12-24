@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-23T21:16:20.097Z",
+ "atualizado": "2026-12-24T01:50:34.947Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3625,6 +3625,101 @@
    "visitante": "Barcelona",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "13:00",
+   "rodada": "",
+   "local": "Estadio de la Cerámica",
+   "cidade": "Villarreal",
+   "mandante": "Villarreal",
+   "visitante": "Sevilla",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "15:15",
+   "rodada": "",
+   "local": "Santiago Bernabéu",
+   "cidade": "Madrid",
+   "mandante": "Real Madrid",
+   "visitante": "Getafe",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "La Rosaleda",
+   "cidade": "Malaga",
+   "mandante": "Málaga",
+   "visitante": "Elche",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "El Sardineros",
+   "cidade": "Santander",
+   "mandante": "Racing Santander",
+   "visitante": "Athletic Bilbao",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Balaidos",
+   "cidade": "Vigo",
+   "mandante": "Celta Vigo",
+   "visitante": "Deportivo",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-23T21:16:26.118Z",
+ "atualizado": "2026-12-24T01:50:40.774Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2742,6 +2742,82 @@
    "visitante": "Rennes",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stade Marie-Marvingt",
+   "cidade": "Le Mans",
+   "mandante": "Le Mans",
+   "visitante": "Lyon",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Decathlon Arena - Stade Pierre-Mauroy",
+   "cidade": "Lille",
+   "mandante": "Lille",
+   "visitante": "Strasbourg",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Stade Jean Bouin",
+   "cidade": "Paris",
+   "mandante": "Paris FC",
+   "visitante": "Le Havre",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Bollaert-Delelis",
+   "cidade": "Lens",
+   "mandante": "Lens",
+   "visitante": "Paris Saint-Germain",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

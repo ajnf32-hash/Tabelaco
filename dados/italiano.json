@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-23T21:16:23.424Z",
+ "atualizado": "2026-12-24T01:50:38.336Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3416,6 +3416,101 @@
    "visitante": "Milan",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "11:30",
+   "rodada": "",
+   "local": "San Siro",
+   "cidade": "Milano",
+   "mandante": "Inter de Milão",
+   "visitante": "Sassuolo",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Giuseppe Sinigaglia",
+   "cidade": "Como",
+   "mandante": "Como",
+   "visitante": "Lecce",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadio Friuli",
+   "cidade": "Udine",
+   "mandante": "Udinese",
+   "visitante": "Atalanta",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Ennio Tardini",
+   "cidade": "Parma",
+   "mandante": "Parma",
+   "visitante": "Napoli",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Renato Dall'Ara",
+   "cidade": "Bologna",
+   "mandante": "Bologna",
+   "visitante": "Juventus",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

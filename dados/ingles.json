@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-23T21:16:18.822Z",
+ "atualizado": "2026-12-24T01:50:33.782Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3853,6 +3853,44 @@
    "visitante": "Aston Villa",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stamford Bridge",
+   "cidade": "London",
+   "mandante": "Chelsea",
+   "visitante": "Newcastle",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "16:30",
+   "rodada": "",
+   "local": "Etihad Stadium",
+   "cidade": "Manchester",
+   "mandante": "Manchester City",
+   "visitante": "Tottenham",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-23T21:16:29.649Z",
+ "atualizado": "2026-12-24T01:50:44.401Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1295,6 +1295,25 @@
    "encerrado": true,
    "situacao": "Full Time",
    "conferencia": "historico",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Arena Credinor",
+   "cidade": "Montes Claros",
+   "mandante": "North EC",
+   "visitante": "URT",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/18399.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
     "espn"
    ]
