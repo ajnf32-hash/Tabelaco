@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-24T21:28:36.756Z",
+ "atualizado": "2026-12-25T01:44:44.431Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3720,6 +3720,25 @@
    "visitante": "Deportivo",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-04",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Estadio La Cartuja",
+   "cidade": "Sevilla",
+   "mandante": "Real Betis",
+   "visitante": "Alavés",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
