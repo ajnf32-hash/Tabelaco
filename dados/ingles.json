@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-26T08:33:07.510Z",
+ "atualizado": "2026-12-26T15:15:25.804Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -67,19 +67,33 @@
   {
    "posicao": 5,
    "grupo": "",
-   "time": "Leeds",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "pontos": 27,
-   "jogos": 16,
+   "time": "Aston Villa",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "pontos": 28,
+   "jogos": 17,
    "vitorias": 7,
-   "empates": 6,
+   "empates": 7,
    "derrotas": 3,
-   "golsPro": 22,
-   "golsContra": 12,
-   "saldo": 10
+   "golsPro": 31,
+   "golsContra": 23,
+   "saldo": 8
   },
   {
    "posicao": 6,
+   "grupo": "",
+   "time": "Leeds",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "pontos": 27,
+   "jogos": 17,
+   "vitorias": 7,
+   "empates": 6,
+   "derrotas": 4,
+   "golsPro": 22,
+   "golsContra": 14,
+   "saldo": 8
+  },
+  {
+   "posicao": 7,
    "grupo": "",
    "time": "Newcastle",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -93,7 +107,7 @@
    "saldo": 4
   },
   {
-   "posicao": 7,
+   "posicao": 8,
    "grupo": "",
    "time": "Brentford",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
@@ -105,20 +119,6 @@
    "golsPro": 29,
    "golsContra": 17,
    "saldo": 12
-  },
-  {
-   "posicao": 8,
-   "grupo": "",
-   "time": "Aston Villa",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-   "pontos": 25,
-   "jogos": 16,
-   "vitorias": 6,
-   "empates": 7,
-   "derrotas": 3,
-   "golsPro": 29,
-   "golsContra": 23,
-   "saldo": 6
   },
   {
    "posicao": 9,
@@ -3340,10 +3340,10 @@
    "visitante": "Leeds",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3362,7 +3362,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3381,7 +3381,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3400,7 +3400,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3419,7 +3419,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
