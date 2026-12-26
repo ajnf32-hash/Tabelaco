@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-26T19:41:08.989Z",
+ "atualizado": "2026-12-26T23:36:46.838Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -25,6 +25,20 @@
   {
    "posicao": 2,
    "grupo": "",
+   "time": "Manchester City",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "pontos": 34,
+   "jogos": 17,
+   "vitorias": 10,
+   "empates": 4,
+   "derrotas": 3,
+   "golsPro": 34,
+   "golsContra": 22,
+   "saldo": 12
+  },
+  {
+   "posicao": 3,
+   "grupo": "",
    "time": "Brighton",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
    "pontos": 33,
@@ -35,20 +49,6 @@
    "golsPro": 36,
    "golsContra": 11,
    "saldo": 25
-  },
-  {
-   "posicao": 3,
-   "grupo": "",
-   "time": "Manchester City",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "pontos": 31,
-   "jogos": 16,
-   "vitorias": 9,
-   "empates": 4,
-   "derrotas": 3,
-   "golsPro": 32,
-   "golsContra": 21,
-   "saldo": 11
   },
   {
    "posicao": 4,
@@ -112,13 +112,13 @@
    "time": "Newcastle",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
    "pontos": 25,
-   "jogos": 16,
+   "jogos": 17,
    "vitorias": 7,
    "empates": 4,
-   "derrotas": 5,
-   "golsPro": 25,
-   "golsContra": 21,
-   "saldo": 4
+   "derrotas": 6,
+   "golsPro": 26,
+   "golsContra": 23,
+   "saldo": 3
   },
   {
    "posicao": 9,
@@ -3454,10 +3454,10 @@
    "visitante": "Manchester City",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 2,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
