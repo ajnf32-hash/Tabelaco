@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "nenhuma",
- "atualizado": "2026-12-25T21:33:00.083Z",
+ "atualizado": "2026-12-26T01:42:40.697Z",
  "classificacao": [],
  "jogos": [
   {
@@ -2931,6 +2931,82 @@
    "encerrado": true,
    "situacao": "Final Score - After Penalties",
    "conferencia": "historico",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Maximino Porpino Filho",
+   "cidade": "Castanhal",
+   "mandante": "CAPITÃO POÇO",
+   "visitante": "ATLÉTICO PIAUIENSE",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Aniceto Moscoso",
+   "cidade": "Rio de Janeiro",
+   "mandante": "Madureira",
+   "visitante": "Serra",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4786.png",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estadio Doutor Hercilio Luz",
+   "cidade": "Itajaí",
+   "mandante": "Marcílio Dias",
+   "visitante": "Primavera SP",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Leôncio de Souza Miranda",
+   "cidade": "Araguaína",
+   "mandante": "Uniáo TO",
+   "visitante": "Sinop",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/18430.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
     "espn"
    ]

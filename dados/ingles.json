@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-25T21:33:25.270Z",
+ "atualizado": "2026-12-26T01:43:07.486Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3891,6 +3891,101 @@
    "visitante": "Tottenham",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Emirates Stadium",
+   "cidade": "London",
+   "mandante": "Arsenal",
+   "visitante": "Brentford",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "American Express Stadium",
+   "cidade": "Falmer",
+   "mandante": "Brighton",
+   "visitante": "Bournemouth",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Hill Dickinson Stadium",
+   "cidade": "Liverpool",
+   "mandante": "Everton",
+   "visitante": "Aston Villa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "The City Ground",
+   "cidade": "Nottingham",
+   "mandante": "Nottingham Forest",
+   "visitante": "Hull City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "hora": "20:15",
+   "rodada": "",
+   "local": "Stadium of Light",
+   "cidade": "Sunderland",
+   "mandante": "Sunderland",
+   "visitante": "Liverpool",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
