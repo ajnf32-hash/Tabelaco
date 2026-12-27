@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-27T10:05:58.227Z",
+ "atualizado": "2026-12-27T16:57:25.013Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -95,6 +95,20 @@
   {
    "posicao": 7,
    "grupo": "",
+   "time": "Chelsea",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "pontos": 26,
+   "jogos": 17,
+   "vitorias": 8,
+   "empates": 2,
+   "derrotas": 7,
+   "golsPro": 33,
+   "golsContra": 30,
+   "saldo": 3
+  },
+  {
+   "posicao": 8,
+   "grupo": "",
    "time": "Brentford",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
    "pontos": 26,
@@ -107,7 +121,7 @@
    "saldo": 12
   },
   {
-   "posicao": 8,
+   "posicao": 9,
    "grupo": "",
    "time": "Newcastle",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
@@ -121,7 +135,7 @@
    "saldo": 3
   },
   {
-   "posicao": 9,
+   "posicao": 10,
    "grupo": "",
    "time": "Hull City",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
@@ -133,20 +147,6 @@
    "golsPro": 23,
    "golsContra": 17,
    "saldo": 6
-  },
-  {
-   "posicao": 10,
-   "grupo": "",
-   "time": "Chelsea",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-   "pontos": 23,
-   "jogos": 16,
-   "vitorias": 7,
-   "empates": 2,
-   "derrotas": 7,
-   "golsPro": 30,
-   "golsContra": 29,
-   "saldo": 1
   },
   {
    "posicao": 11,
@@ -224,13 +224,13 @@
    "time": "Coventry City",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
    "pontos": 16,
-   "jogos": 16,
+   "jogos": 17,
    "vitorias": 5,
    "empates": 1,
-   "derrotas": 10,
-   "golsPro": 17,
-   "golsContra": 34,
-   "saldo": -17
+   "derrotas": 11,
+   "golsPro": 18,
+   "golsContra": 37,
+   "saldo": -19
   },
   {
    "posicao": 17,
@@ -3473,10 +3473,10 @@
    "visitante": "Chelsea",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 3,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3495,7 +3495,7 @@
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
-   "situacao": "Scheduled",
+   "situacao": "First Half",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
