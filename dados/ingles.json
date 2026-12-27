@@ -6,20 +6,20 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-27T16:57:25.013Z",
+ "atualizado": "2026-12-27T21:24:52.102Z",
  "classificacao": [
   {
    "posicao": 1,
    "grupo": "",
    "time": "Arsenal",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-   "pontos": 37,
-   "jogos": 16,
+   "pontos": 38,
+   "jogos": 17,
    "vitorias": 11,
-   "empates": 4,
+   "empates": 5,
    "derrotas": 1,
-   "golsPro": 28,
-   "golsContra": 14,
+   "golsPro": 29,
+   "golsContra": 15,
    "saldo": 14
   },
   {
@@ -182,13 +182,13 @@
    "time": "Nottingham Forest",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
    "pontos": 18,
-   "jogos": 16,
+   "jogos": 17,
    "vitorias": 4,
    "empates": 6,
-   "derrotas": 6,
+   "derrotas": 7,
    "golsPro": 17,
-   "golsContra": 21,
-   "saldo": -4
+   "golsContra": 23,
+   "saldo": -6
   },
   {
    "posicao": 14,
@@ -235,6 +235,34 @@
   {
    "posicao": 17,
    "grupo": "",
+   "time": "Manchester United",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "pontos": 14,
+   "jogos": 17,
+   "vitorias": 3,
+   "empates": 5,
+   "derrotas": 9,
+   "golsPro": 23,
+   "golsContra": 35,
+   "saldo": -12
+  },
+  {
+   "posicao": 18,
+   "grupo": "",
+   "time": "Crystal Palace",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "pontos": 13,
+   "jogos": 17,
+   "vitorias": 3,
+   "empates": 4,
+   "derrotas": 10,
+   "golsPro": 23,
+   "golsContra": 39,
+   "saldo": -16
+  },
+  {
+   "posicao": 19,
+   "grupo": "",
    "time": "Ipswich Town",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
    "pontos": 13,
@@ -247,7 +275,7 @@
    "saldo": -17
   },
   {
-   "posicao": 18,
+   "posicao": 20,
    "grupo": "",
    "time": "Fulham",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
@@ -259,34 +287,6 @@
    "golsPro": 15,
    "golsContra": 27,
    "saldo": -12
-  },
-  {
-   "posicao": 19,
-   "grupo": "",
-   "time": "Crystal Palace",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-   "pontos": 12,
-   "jogos": 16,
-   "vitorias": 3,
-   "empates": 3,
-   "derrotas": 10,
-   "golsPro": 22,
-   "golsContra": 38,
-   "saldo": -16
-  },
-  {
-   "posicao": 20,
-   "grupo": "",
-   "time": "Manchester United",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-   "pontos": 11,
-   "jogos": 16,
-   "vitorias": 2,
-   "empates": 5,
-   "derrotas": 9,
-   "golsPro": 21,
-   "golsContra": 35,
-   "saldo": -14
   }
  ],
  "jogos": [
@@ -3492,10 +3492,10 @@
    "visitante": "Nottingham Forest",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "First Half",
+   "golsMandante": 2,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3511,10 +3511,10 @@
    "visitante": "Arsenal",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
