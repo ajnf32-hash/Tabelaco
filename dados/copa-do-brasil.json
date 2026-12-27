@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "nenhuma",
- "atualizado": "2026-12-26T23:36:19.884Z",
+ "atualizado": "2026-12-27T02:51:35.599Z",
  "classificacao": [],
  "jogos": [
   {
@@ -3002,6 +3002,196 @@
    "visitante": "Sinop",
    "escudoMandante": "",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/18430.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "00:30",
+   "rodada": "",
+   "local": "Arena Capivari",
+   "cidade": "Capivari",
+   "mandante": "Capivariano",
+   "visitante": "BATAGUASSU",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estadio Luiz Benedito",
+   "cidade": "Goiatubanm",
+   "mandante": "AGRO ESPORTE CLUB",
+   "visitante": "Bare",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Maximino Porpino Filho",
+   "cidade": "Castanhal",
+   "mandante": "Castanhal U20",
+   "visitante": "SÃO JOSÉ AP",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Municipal Juca Sampaio",
+   "cidade": "Palmeira dos Indios",
+   "mandante": "CSE",
+   "visitante": "Potiguar de Mossoro",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Mauro Sampaio",
+   "cidade": "Juazeiro do Norte",
+   "mandante": "Icasa",
+   "visitante": "DECISÃO GOIANA FUTEBOL CLUBE",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Municipal Waldomiro Borges",
+   "cidade": "Jequié",
+   "mandante": "Jequié",
+   "visitante": "North EC",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio José Candido dos Santos",
+   "cidade": "",
+   "mandante": "Naviraiense",
+   "visitante": "SÃO JOSEENSE",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Durival de Britto e Silva",
+   "cidade": "Curitiba",
+   "mandante": "Paraná",
+   "visitante": "Novo Hamburgo",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3453.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/7388.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Municipal José Ângelo Cassol",
+   "cidade": "",
+   "mandante": "Rondoniense",
+   "visitante": "Rio Branco FC",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/18425.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17319.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Salvador Venâncio da Costa",
+   "cidade": "Vitória",
+   "mandante": "Vitória-ES",
+   "visitante": "Porta BA",
+   "escudoMandante": "",
+   "escudoVisitante": "",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

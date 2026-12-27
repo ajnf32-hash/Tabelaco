@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-26T23:36:46.838Z",
+ "atualizado": "2026-12-27T02:52:01.562Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3986,6 +3986,82 @@
    "visitante": "Liverpool",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Selhurst Park",
+   "cidade": "London",
+   "mandante": "Crystal Palace",
+   "visitante": "Chelsea",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Craven Cottage",
+   "cidade": "London",
+   "mandante": "Fulham",
+   "visitante": "Tottenham",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "19:30",
+   "rodada": "",
+   "local": "Portman Road",
+   "cidade": "Ipswich",
+   "mandante": "Ipswich Town",
+   "visitante": "Coventry City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "20:15",
+   "rodada": "",
+   "local": "Elland Road",
+   "cidade": "Leeds",
+   "mandante": "Leeds",
+   "visitante": "Manchester City",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

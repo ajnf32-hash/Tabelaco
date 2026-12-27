@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-26T23:37:01.521Z",
+ "atualizado": "2026-12-27T02:52:12.828Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1309,6 +1309,82 @@
    "visitante": "URT",
    "escudoMandante": "",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/18399.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:00",
+   "rodada": "",
+   "local": "Arena MRV",
+   "cidade": "Belo Horizonte",
+   "mandante": "Atlético-MG",
+   "visitante": "Itabirito",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:00",
+   "rodada": "",
+   "local": "Estádio Municipal Irmão Gino Maria Rossi",
+   "cidade": "Pouso Alegre",
+   "mandante": "Pouso Alegre",
+   "visitante": "América Mineiro",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:00",
+   "rodada": "",
+   "local": "Estádio Antônio Guimarães Almeida",
+   "cidade": "Tombos",
+   "mandante": "Tombense",
+   "visitante": "Democrata SL",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/17339.png",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Arena Vera Cruz",
+   "cidade": "Betim",
+   "mandante": "Betim FC",
+   "visitante": "Uberlândia",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/9460.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
