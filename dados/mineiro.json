@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-27T21:25:02.522Z",
+ "atualizado": "2026-12-28T01:39:45.274Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1385,6 +1385,25 @@
    "visitante": "Uberlândia",
    "escudoMandante": "",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/9460.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "00:30",
+   "rodada": "",
+   "local": "Estádio Castor Cifuentes",
+   "cidade": "Nova Lima",
+   "mandante": "Villa Nova-MG",
+   "visitante": "Cruzeiro",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4910.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2022.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

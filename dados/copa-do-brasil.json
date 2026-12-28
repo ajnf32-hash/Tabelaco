@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "nenhuma",
- "atualizado": "2026-12-27T21:24:26.421Z",
+ "atualizado": "2026-12-28T01:39:10.814Z",
  "classificacao": [],
  "jogos": [
   {
@@ -3192,6 +3192,82 @@
    "visitante": "Porta BA",
    "escudoMandante": "",
    "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "00:30",
+   "rodada": "",
+   "local": "Estádio Moça Bonita",
+   "cidade": "Rio de Janeiro",
+   "mandante": "Bangu",
+   "visitante": "UNIÃO SÃO JOÃO",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/10265.png",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Municipal Orfelino Martins Valente",
+   "cidade": "Para",
+   "mandante": "CAMETÁ",
+   "visitante": "Oratorio",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Estádio Augustinho Pires de Lima",
+   "cidade": "Sobradinho",
+   "mandante": "Sobradinho",
+   "visitante": "Anapolina",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "hora": "22:30",
+   "rodada": "",
+   "local": "Arena DB - DanBred (Zama Maciel)",
+   "cidade": "Patos de Minas",
+   "mandante": "URT",
+   "visitante": "Boavista",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/18399.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/900.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
