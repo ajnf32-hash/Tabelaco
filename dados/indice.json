@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T20:46:25.389Z",
+ "atualizado": "2026-12-29T03:38:28.649Z",
  "temporada": 2026,
  "locais": {
   "escudos": []
@@ -64,7 +64,7 @@
     10,
     11
    ],
-   "jogos": 172,
+   "jogos": 174,
    "temTabela": false
   },
   {
@@ -147,7 +147,7 @@
     4,
     5
    ],
-   "jogos": 182,
+   "jogos": 183,
    "temTabela": true
   },
   {
@@ -189,7 +189,7 @@
     4,
     5
    ],
-   "jogos": 126,
+   "jogos": 127,
    "temTabela": true
   },
   {
