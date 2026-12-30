@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-29T20:26:32.459Z",
+ "atualizado": "2026-12-30T01:34:10.566Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3553,7 +3553,7 @@
    "golsVisitante": 1,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3758,6 +3758,63 @@
    "visitante": "Getafe",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "13:00",
+   "rodada": "",
+   "local": "Riyadh Air Metropolitano",
+   "cidade": "Madrid",
+   "mandante": "Atlético de Madrid",
+   "visitante": "Racing Santander",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "15:15",
+   "rodada": "",
+   "local": "Riazor",
+   "cidade": "La Coruña",
+   "mandante": "Deportivo",
+   "visitante": "Rayo Vallecano",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Santiago Bernabéu",
+   "cidade": "Madrid",
+   "mandante": "Real Madrid",
+   "visitante": "Levante",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

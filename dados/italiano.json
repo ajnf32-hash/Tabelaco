@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-29T20:26:33.630Z",
+ "atualizado": "2026-12-30T01:34:13.179Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3701,6 +3701,63 @@
    "visitante": "Cagliari",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "U-Power Stadium",
+   "cidade": "Monza",
+   "mandante": "Monza",
+   "visitante": "Frosinone",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Olimpico",
+   "cidade": "Roma",
+   "mandante": "Roma",
+   "visitante": "Milan",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Renato Dall'Ara",
+   "cidade": "Bologna",
+   "mandante": "Bologna",
+   "visitante": "Genoa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T20:26:40.535Z",
+ "atualizado": "2026-12-30T01:34:28.140Z",
  "temporada": 2026,
  "locais": {
   "escudos": []
@@ -147,7 +147,7 @@
     4,
     5
    ],
-   "jogos": 183,
+   "jogos": 186,
    "temTabela": true
   },
   {
@@ -168,7 +168,7 @@
     4,
     5
    ],
-   "jogos": 180,
+   "jogos": 183,
    "temTabela": true
   },
   {
@@ -189,7 +189,7 @@
     4,
     5
    ],
-   "jogos": 127,
+   "jogos": 133,
    "temTabela": true
   },
   {
@@ -240,7 +240,7 @@
     3,
     4
    ],
-   "jogos": 72,
+   "jogos": 76,
    "temTabela": true
   },
   {
@@ -255,7 +255,7 @@
     3,
     4
    ],
-   "jogos": 65,
+   "jogos": 67,
    "temTabela": true
   },
   {
@@ -270,7 +270,7 @@
     3,
     4
    ],
-   "jogos": 64,
+   "jogos": 70,
    "temTabela": true
   }
  ]

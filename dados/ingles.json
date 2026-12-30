@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-29T20:26:29.046Z",
+ "atualizado": "2026-12-30T01:34:03.977Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -27,10 +27,10 @@
    "grupo": "",
    "time": "Manchester City",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "pontos": 34,
-   "jogos": 17,
+   "pontos": 35,
+   "jogos": 18,
    "vitorias": 10,
-   "empates": 4,
+   "empates": 5,
    "derrotas": 3,
    "golsPro": 34,
    "golsContra": 22,
@@ -41,17 +41,31 @@
    "grupo": "",
    "time": "Brighton",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "pontos": 33,
-   "jogos": 17,
+   "pontos": 34,
+   "jogos": 18,
    "vitorias": 10,
-   "empates": 3,
+   "empates": 4,
    "derrotas": 4,
-   "golsPro": 36,
-   "golsContra": 11,
+   "golsPro": 37,
+   "golsContra": 12,
    "saldo": 25
   },
   {
    "posicao": 4,
+   "grupo": "",
+   "time": "Leeds",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "pontos": 30,
+   "jogos": 18,
+   "vitorias": 8,
+   "empates": 6,
+   "derrotas": 4,
+   "golsPro": 27,
+   "golsContra": 14,
+   "saldo": 13
+  },
+  {
+   "posicao": 5,
    "grupo": "",
    "time": "Liverpool",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
@@ -65,7 +79,7 @@
    "saldo": 7
   },
   {
-   "posicao": 5,
+   "posicao": 6,
    "grupo": "",
    "time": "Aston Villa",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -76,20 +90,6 @@
    "derrotas": 3,
    "golsPro": 31,
    "golsContra": 23,
-   "saldo": 8
-  },
-  {
-   "posicao": 6,
-   "grupo": "",
-   "time": "Leeds",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "pontos": 27,
-   "jogos": 17,
-   "vitorias": 7,
-   "empates": 6,
-   "derrotas": 4,
-   "golsPro": 22,
-   "golsContra": 14,
    "saldo": 8
   },
   {
@@ -140,26 +140,26 @@
    "time": "Hull City",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "pontos": 25,
-   "jogos": 17,
+   "jogos": 18,
    "vitorias": 6,
    "empates": 7,
-   "derrotas": 4,
+   "derrotas": 5,
    "golsPro": 23,
-   "golsContra": 17,
-   "saldo": 6
+   "golsContra": 22,
+   "saldo": 1
   },
   {
    "posicao": 11,
    "grupo": "",
    "time": "Tottenham",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "pontos": 23,
-   "jogos": 17,
+   "pontos": 24,
+   "jogos": 18,
    "vitorias": 6,
-   "empates": 5,
+   "empates": 6,
    "derrotas": 6,
-   "golsPro": 18,
-   "golsContra": 17,
+   "golsPro": 19,
+   "golsContra": 18,
    "saldo": 1
   },
   {
@@ -179,6 +179,20 @@
   {
    "posicao": 13,
    "grupo": "",
+   "time": "Everton",
+   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "pontos": 19,
+   "jogos": 18,
+   "vitorias": 4,
+   "empates": 7,
+   "derrotas": 7,
+   "golsPro": 18,
+   "golsContra": 25,
+   "saldo": -7
+  },
+  {
+   "posicao": 14,
+   "grupo": "",
    "time": "Nottingham Forest",
    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
    "pontos": 18,
@@ -189,20 +203,6 @@
    "golsPro": 17,
    "golsContra": 23,
    "saldo": -6
-  },
-  {
-   "posicao": 14,
-   "grupo": "",
-   "time": "Everton",
-   "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "pontos": 18,
-   "jogos": 17,
-   "vitorias": 4,
-   "empates": 6,
-   "derrotas": 7,
-   "golsPro": 18,
-   "golsContra": 25,
-   "saldo": -7
   },
   {
    "posicao": 15,
@@ -3325,7 +3325,7 @@
    "golsVisitante": 2,
    "encerrado": true,
    "situacao": "Full Time",
-   "conferencia": "sozinho",
+   "conferencia": "historico",
    "fontes": [
     "espn"
    ]
@@ -3530,10 +3530,10 @@
    "visitante": "Leeds",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Halftime",
+   "golsMandante": 0,
+   "golsVisitante": 5,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3549,10 +3549,10 @@
    "visitante": "Brighton",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Halftime",
+   "golsMandante": 1,
+   "golsVisitante": 1,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"
@@ -3568,10 +3568,10 @@
    "visitante": "Manchester City",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "First Half",
+   "golsMandante": 0,
+   "golsVisitante": 0,
+   "encerrado": true,
+   "situacao": "Full Time",
    "conferencia": "sozinho",
    "fontes": [
     "espn"

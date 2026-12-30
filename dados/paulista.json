@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-29T20:26:38.385Z",
+ "atualizado": "2026-12-30T01:34:22.885Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1598,6 +1598,82 @@
    "encerrado": true,
    "situacao": "Full Time",
    "conferencia": "historico",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "19:00",
+   "rodada": "",
+   "local": "Neo Química Arena",
+   "cidade": "Sao Paulo",
+   "mandante": "Corinthians",
+   "visitante": "Novorizontino",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/18127.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "Estádio Fonte Luminosa",
+   "cidade": "Araraquara",
+   "mandante": "Ferroviária",
+   "visitante": "Portuguesa",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/18126.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4773.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "21:45",
+   "rodada": "",
+   "local": "Estádio Municipal Cicero de Souza Marques",
+   "cidade": "Bragança Paulista",
+   "mandante": "Red Bull Bragantino",
+   "visitante": "EC Noroeste",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "23:30",
+   "rodada": "",
+   "local": "Arena Capivari",
+   "cidade": "Capivari",
+   "mandante": "Capivariano",
+   "visitante": "Palmeiras",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
    "fontes": [
     "espn"
    ]

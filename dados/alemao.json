@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-29T20:26:34.826Z",
+ "atualizado": "2026-12-30T01:34:15.851Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2666,6 +2666,120 @@
    "visitante": "Mainz",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "14:30",
+   "rodada": "",
+   "local": "Deutsche Bank Park",
+   "cidade": "Frankfurt",
+   "mandante": "Eintracht Frankfurt",
+   "visitante": "Schalke 04",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "14:30",
+   "rodada": "",
+   "local": "RheinEnergieStadion",
+   "cidade": "Cologne",
+   "mandante": "Colônia",
+   "visitante": "Freiburg",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "14:30",
+   "rodada": "",
+   "local": "Home Deluxe Arena",
+   "cidade": "Paderborn",
+   "mandante": "Paderborn",
+   "visitante": "RB Leipzig",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "14:30",
+   "rodada": "",
+   "local": "PreZero Arena",
+   "cidade": "Sinsheim",
+   "mandante": "Hoffenheim",
+   "visitante": "Elversberg",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "14:30",
+   "rodada": "",
+   "local": "MHPArena",
+   "cidade": "Stuttgart",
+   "mandante": "Stuttgart",
+   "visitante": "Augsburg",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "BORUSSIA-PARK",
+   "cidade": "Mönchengladbach",
+   "mandante": "Borussia Mönchengladbach",
+   "visitante": "Bayern de Munique",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
