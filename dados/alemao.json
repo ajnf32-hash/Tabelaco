@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-30T22:26:38.148Z",
+ "atualizado": "2026-12-31T03:02:13.799Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2780,6 +2780,44 @@
    "visitante": "Bayern de Munique",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "14:30",
+   "rodada": "",
+   "local": "Weserstadion",
+   "cidade": "Bremen",
+   "mandante": "Werder Bremen",
+   "visitante": "Union Berlin",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "16:30",
+   "rodada": "",
+   "local": "Volksparkstadion",
+   "cidade": "Hamburg Norderstedt",
+   "mandante": "Hamburgo",
+   "visitante": "Bayer Leverkusen",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

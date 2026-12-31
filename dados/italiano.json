@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-30T22:26:36.460Z",
+ "atualizado": "2026-12-31T03:02:12.643Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3758,6 +3758,101 @@
    "visitante": "Genoa",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "11:30",
+   "rodada": "",
+   "local": "Giuseppe Sinigaglia",
+   "cidade": "Como",
+   "mandante": "Como",
+   "visitante": "Lazio",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stadio Artemio Franchi",
+   "cidade": "Firenze",
+   "mandante": "Fiorentina",
+   "visitante": "Lecce",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Ennio Tardini",
+   "cidade": "Parma",
+   "mandante": "Parma",
+   "visitante": "Venezia",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "17:00",
+   "rodada": "",
+   "local": "Stadio Olimpico Grande Torino",
+   "cidade": "Torino",
+   "mandante": "Torino",
+   "visitante": "Atalanta",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "San Siro",
+   "cidade": "Milano",
+   "mandante": "Inter de Milão",
+   "visitante": "Juventus",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

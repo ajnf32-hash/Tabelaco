@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-30T22:26:35.110Z",
+ "atualizado": "2026-12-31T03:02:11.366Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3815,6 +3815,101 @@
    "visitante": "Levante",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "13:00",
+   "rodada": "",
+   "local": "Mendizorrotza",
+   "cidade": "Vitoria-Gasteiz",
+   "mandante": "Alavés",
+   "visitante": "Real Sociedad",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "15:15",
+   "rodada": "",
+   "local": "RCDE Stadium",
+   "cidade": "Barcelona",
+   "mandante": "Espanyol",
+   "visitante": "Real Betis",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "15:15",
+   "rodada": "",
+   "local": "Mestalla Stadium",
+   "cidade": "Manises",
+   "mandante": "Valencia",
+   "visitante": "Málaga",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "17:30",
+   "rodada": "",
+   "local": "San Mamés",
+   "cidade": "Bilbao",
+   "mandante": "Athletic Bilbao",
+   "visitante": "Villarreal",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "20:00",
+   "rodada": "",
+   "local": "El Sadar",
+   "cidade": "Pamplona",
+   "mandante": "Osasuna",
+   "visitante": "Barcelona",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

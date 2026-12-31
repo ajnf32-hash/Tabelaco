@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-30T22:26:43.163Z",
+ "atualizado": "2026-12-31T03:02:18.751Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1442,6 +1442,82 @@
    "visitante": "North EC",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6154.png",
    "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "19:00",
+   "rodada": "",
+   "local": "Estádio Joaquim Henrique Nogueira",
+   "cidade": "Sete Lagoas",
+   "mandante": "Democrata SL",
+   "visitante": "Villa Nova-MG",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4910.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "19:00",
+   "rodada": "",
+   "local": "Estádio Municipal Prefeito Dilzon Luiz de Melo",
+   "cidade": "Varginha",
+   "mandante": "Itabirito",
+   "visitante": "Pouso Alegre",
+   "escudoMandante": "",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "21:00",
+   "rodada": "",
+   "local": "Estadio Mineirão",
+   "cidade": "Belo Horizonte",
+   "mandante": "Cruzeiro",
+   "visitante": "Betim FC",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2022.png",
+   "escudoVisitante": "",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "21:30",
+   "rodada": "",
+   "local": "Arena DB - DanBred (Zama Maciel)",
+   "cidade": "Patos de Minas",
+   "mandante": "URT",
+   "visitante": "Tombense",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/18399.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17339.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

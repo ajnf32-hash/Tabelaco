@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "nenhuma",
- "atualizado": "2026-12-30T22:26:09.627Z",
+ "atualizado": "2026-12-31T03:01:42.727Z",
  "classificacao": [],
  "jogos": [
   {
@@ -3168,7 +3168,7 @@
    "hora": "22:30",
    "rodada": "",
    "local": "Estádio Municipal José Ângelo Cassol",
-   "cidade": "",
+   "cidade": "Rolim de Moura",
    "mandante": "Rondoniense",
    "visitante": "Rio Branco FC",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/18425.png",
