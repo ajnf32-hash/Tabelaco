@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2026-12-31T18:38:49.962Z",
+ "atualizado": "2027-01-01T00:21:37.241Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2818,6 +2818,519 @@
    "visitante": "Paris Saint-Germain",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-15",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Vélodrome",
+   "cidade": "Marseille",
+   "mandante": "Marselha",
+   "visitante": "Lille",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-16",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Stade Raymond Kopa",
+   "cidade": "Angers",
+   "mandante": "Angers",
+   "visitante": "Paris Saint-Germain",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-16",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade de l'Abbé-Deschamps",
+   "cidade": "Auxerre",
+   "mandante": "Auxerre",
+   "visitante": "Troyes",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-16",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Allianz Riviera",
+   "cidade": "Nice",
+   "mandante": "Nice",
+   "visitante": "Le Havre",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-16",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Roazhon Park",
+   "cidade": "Rennes",
+   "mandante": "Rennes",
+   "visitante": "Lens",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-16",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade de la Meinau",
+   "cidade": "Strasbourg",
+   "mandante": "Strasbourg",
+   "visitante": "Le Mans",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-17",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stade Jean Bouin",
+   "cidade": "Paris",
+   "mandante": "Paris FC",
+   "visitante": "Toulouse",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-17",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Stade Louis II",
+   "cidade": "Monaco",
+   "mandante": "Monaco",
+   "visitante": "Brest",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-17",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Groupama Stadium",
+   "cidade": "Lyon",
+   "mandante": "Lyon",
+   "visitante": "Lorient",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-22",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade de l'Aube",
+   "cidade": "Paris",
+   "mandante": "Troyes",
+   "visitante": "Monaco",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-23",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Decathlon Arena - Stade Pierre-Mauroy",
+   "cidade": "Lille",
+   "mandante": "Lille",
+   "visitante": "Paris FC",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-23",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Marie-Marvingt",
+   "cidade": "Le Mans",
+   "mandante": "Le Mans",
+   "visitante": "Angers",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-23",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Bollaert-Delelis",
+   "cidade": "Lens",
+   "mandante": "Lens",
+   "visitante": "Brest",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-23",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Parc des Princes",
+   "cidade": "Paris",
+   "mandante": "Paris Saint-Germain",
+   "visitante": "Auxerre",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-23",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stadium Municipal de Toulouse",
+   "cidade": "Toulouse",
+   "mandante": "Toulouse",
+   "visitante": "Nice",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-24",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Stade Océane",
+   "cidade": "Le Havre",
+   "mandante": "Le Havre",
+   "visitante": "Rennes",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-24",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Stade du Moustoir - Yves Allainmat",
+   "cidade": "Lorient",
+   "mandante": "Lorient",
+   "visitante": "Marselha",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-24",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade de la Meinau",
+   "cidade": "Strasbourg",
+   "mandante": "Strasbourg",
+   "visitante": "Lyon",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-29",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Francis-Le Blé",
+   "cidade": "Brest",
+   "mandante": "Brest",
+   "visitante": "Strasbourg",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Stade Louis II",
+   "cidade": "Monaco",
+   "mandante": "Monaco",
+   "visitante": "Paris Saint-Germain",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Raymond Kopa",
+   "cidade": "Angers",
+   "mandante": "Angers",
+   "visitante": "Le Havre",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Marie-Marvingt",
+   "cidade": "Le Mans",
+   "mandante": "Le Mans",
+   "visitante": "Nice",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stade Jean Bouin",
+   "cidade": "Paris",
+   "mandante": "Paris FC",
+   "visitante": "Auxerre",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-30",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Stadium Municipal de Toulouse",
+   "cidade": "Toulouse",
+   "mandante": "Toulouse",
+   "visitante": "Lens",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-31",
+   "hora": "14:00",
+   "rodada": "",
+   "local": "Roazhon Park",
+   "cidade": "Rennes",
+   "mandante": "Rennes",
+   "visitante": "Lorient",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-31",
+   "hora": "16:15",
+   "rodada": "",
+   "local": "Stade Vélodrome",
+   "cidade": "Marseille",
+   "mandante": "Marselha",
+   "visitante": "Troyes",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-31",
+   "hora": "19:45",
+   "rodada": "",
+   "local": "Groupama Stadium",
+   "cidade": "Lyon",
+   "mandante": "Lyon",
+   "visitante": "Lille",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,
