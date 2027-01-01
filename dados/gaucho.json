@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "calculada",
- "atualizado": "2027-01-01T07:36:20.270Z",
+ "atualizado": "2027-01-01T16:04:13.323Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1396,64 +1396,7 @@
   },
   {
    "data": "2027-01-09",
-   "hora": "20:00",
-   "rodada": "",
-   "local": "Estádio Francisco Stédile (Centenário)",
-   "cidade": "Caxias do Sul",
-   "mandante": "Caxias do Sul",
-   "visitante": "São Luiz-RS",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/7391.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
-   "fontes": [
-    "espn"
-   ]
-  },
-  {
-   "data": "2027-01-09",
-   "hora": "20:00",
-   "rodada": "",
-   "local": "Arena do Grêmio",
-   "cidade": "Porto Alegre",
-   "mandante": "Grêmio",
-   "visitante": "Ypiranga",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4935.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
-   "fontes": [
-    "espn"
-   ]
-  },
-  {
-   "data": "2027-01-09",
-   "hora": "20:00",
-   "rodada": "",
-   "local": "Estadio Antonio Magalhães Rossel",
-   "cidade": "Bage",
-   "mandante": "Guarany de Bagé",
-   "visitante": "Juventude",
-   "escudoMandante": "",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6270.png",
-   "golsMandante": null,
-   "golsVisitante": null,
-   "encerrado": false,
-   "situacao": "Scheduled",
-   "conferencia": "sozinho",
-   "fontes": [
-    "espn"
-   ]
-  },
-  {
-   "data": "2027-01-09",
-   "hora": "20:00",
+   "hora": "19:00",
    "rodada": "",
    "local": "Montanha dos Vinhedos",
    "cidade": "Bento Gonçalves",
@@ -1472,7 +1415,45 @@
   },
   {
    "data": "2027-01-09",
-   "hora": "20:00",
+   "hora": "21:30",
+   "rodada": "",
+   "local": "Estadio Antonio Magalhães Rossel",
+   "cidade": "Bage",
+   "mandante": "Guarany de Bagé",
+   "visitante": "Juventude",
+   "escudoMandante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/6270.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "22:00",
+   "rodada": "",
+   "local": "Estádio Francisco Stédile (Centenário)",
+   "cidade": "Caxias do Sul",
+   "mandante": "Caxias do Sul",
+   "visitante": "São Luiz-RS",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/7391.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "hora": "19:00",
    "rodada": "",
    "local": "Estádio Vermelhão da Serra",
    "cidade": "Passo Fundo",
@@ -1490,8 +1471,27 @@
    ]
   },
   {
-   "data": "2027-01-09",
-   "hora": "20:00",
+   "data": "2027-01-10",
+   "hora": "21:00",
+   "rodada": "",
+   "local": "Arena do Grêmio",
+   "cidade": "Porto Alegre",
+   "mandante": "Grêmio",
+   "visitante": "Ypiranga",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4935.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-11",
+   "hora": "23:00",
    "rodada": "",
    "local": "Francisco Novelletto Neto (Passo d'Areia)",
    "cidade": "Porto Alegre",
