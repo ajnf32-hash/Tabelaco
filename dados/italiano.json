@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-02T02:55:34.750Z",
+ "atualizado": "2027-01-02T10:12:53.883Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2218,7 +2218,7 @@
    "mandante": "Cagliari",
    "visitante": "Frosinone",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-   "escudoVisitante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
    "golsMandante": 1,
    "golsVisitante": 0,
    "encerrado": true,

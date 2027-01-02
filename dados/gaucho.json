@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "calculada",
- "atualizado": "2027-01-02T02:55:53.294Z",
+ "atualizado": "2027-01-02T10:13:08.926Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -738,7 +738,7 @@
    "mandante": "São José-RS",
    "visitante": "Caxias do Sul",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7389.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
+   "escudoVisitante": "",
    "golsMandante": 1,
    "golsVisitante": 0,
    "encerrado": true,

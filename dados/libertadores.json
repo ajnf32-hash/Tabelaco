@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-02T02:54:36.672Z",
+ "atualizado": "2027-01-02T10:11:58.989Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2442,7 +2442,7 @@
    "cidade": "Cusco",
    "mandante": "Cusco FC",
    "visitante": "Independiente Medellín",
-   "escudoMandante": "",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/11995.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
    "golsMandante": 2,
    "golsVisitante": 3,
@@ -2651,8 +2651,8 @@
    "cidade": "Asunción",
    "mandante": "Libertad",
    "visitante": "UCV FC",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2670.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/10094.png",
+   "escudoMandante": "",
+   "escudoVisitante": "",
    "golsMandante": 0,
    "golsVisitante": 1,
    "encerrado": true,

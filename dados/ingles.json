@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-02T02:55:18.437Z",
+ "atualizado": "2027-01-02T10:12:38.835Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -2047,7 +2047,7 @@
    "mandante": "Arsenal",
    "visitante": "Hull City",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-   "escudoVisitante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "golsMandante": 1,
    "golsVisitante": 0,
    "encerrado": true,
@@ -3472,7 +3472,7 @@
    "mandante": "Coventry City",
    "visitante": "Chelsea",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-   "escudoVisitante": "",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
    "golsMandante": 1,
    "golsVisitante": 3,
    "encerrado": true,
