@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-01T22:12:52.146Z",
+ "atualizado": "2027-01-02T02:55:30.923Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -3319,7 +3319,7 @@
    "cidade": "San Sebastian",
    "mandante": "Real Sociedad",
    "visitante": "Getafe",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "escudoMandante": "https://a.espncdn.com/guid/b69b45f1-9c19-ea12-709f-fd54107d410d/logos/default.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
    "golsMandante": 2,
    "golsVisitante": 0,

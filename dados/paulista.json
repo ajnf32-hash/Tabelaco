@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-01T22:13:08.635Z",
+ "atualizado": "2027-01-02T02:55:50.162Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1745,6 +1745,25 @@
    "visitante": "Mirassol",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-12",
+   "hora": "22:00",
+   "rodada": "",
+   "local": "Estádio Dr. Jorge Ismael de Biasi",
+   "cidade": "Novo Horizonte",
+   "mandante": "Novorizontino",
+   "visitante": "Capivariano",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/18127.png",
+   "escudoVisitante": "",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

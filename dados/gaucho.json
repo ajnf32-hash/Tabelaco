@@ -6,7 +6,7 @@
  "temporada": 2026,
  "temporadaTabela": 2026,
  "origemTabela": "calculada",
- "atualizado": "2027-01-01T22:13:10.743Z",
+ "atualizado": "2027-01-02T02:55:53.294Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1499,6 +1499,25 @@
    "visitante": "Internacional",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/7389.png",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
+   "golsMandante": null,
+   "golsVisitante": null,
+   "encerrado": false,
+   "situacao": "Scheduled",
+   "conferencia": "sozinho",
+   "fontes": [
+    "espn"
+   ]
+  },
+  {
+   "data": "2027-01-12",
+   "hora": "23:00",
+   "rodada": "",
+   "local": "Estádio Bento Freitas",
+   "cidade": "Pelotas",
+   "mandante": "Brasil de Pelotas",
+   "visitante": "Caxias do Sul",
+   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/17134.png",
+   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
    "golsMandante": null,
    "golsVisitante": null,
    "encerrado": false,

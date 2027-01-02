@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-01T22:13:06.582Z",
+ "atualizado": "2027-01-02T02:55:47.049Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -1221,7 +1221,7 @@
    "mandante": "Paris Saint-Germain",
    "visitante": "Le Mans",
    "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "escudoVisitante": "",
    "golsMandante": 3,
    "golsVisitante": 1,
    "encerrado": true,

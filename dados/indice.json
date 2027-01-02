@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T22:13:10.744Z",
+ "atualizado": "2027-01-02T02:55:53.295Z",
  "temporada": 2026,
  "locais": {
   "escudos": []
@@ -240,7 +240,7 @@
     3,
     4
    ],
-   "jogos": 80,
+   "jogos": 81,
    "temTabela": true
   },
   {
@@ -270,7 +270,7 @@
     3,
     4
    ],
-   "jogos": 70,
+   "jogos": 71,
    "temTabela": true
   }
  ]

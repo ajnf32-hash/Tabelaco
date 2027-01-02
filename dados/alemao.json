@@ -6,7 +6,7 @@
  "temporada": 2027,
  "temporadaTabela": 2026,
  "origemTabela": "fonte",
- "atualizado": "2027-01-01T22:13:05.190Z",
+ "atualizado": "2027-01-02T02:55:45.122Z",
  "classificacao": [
   {
    "posicao": 1,
@@ -669,8 +669,8 @@
    "cidade": "Mainz",
    "mandante": "Mainz",
    "visitante": "Eintracht Frankfurt",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-   "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+   "escudoMandante": "",
+   "escudoVisitante": "",
    "golsMandante": 1,
    "golsVisitante": 3,
    "encerrado": true,
@@ -3215,7 +3215,7 @@
    "cidade": "Paderborn",
    "mandante": "Paderborn",
    "visitante": "Mainz",
-   "escudoMandante": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+   "escudoMandante": "",
    "escudoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
    "golsMandante": null,
    "golsVisitante": null,
